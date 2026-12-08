@@ -1,0 +1,481 @@
+﻿sampling_year,raw_row_number,slot,coordinate_raw,coordinate_parsed,spatial_point_id,coordinate_match_distance_km,coordinate_match_status,component_label_raw,component_family,ex_raw,em_raw,ex,em,pair_qc_status,pair_qc_reason,em_not_above_ex,range_and_positive_gap,strict_valid,near_boundary,numeric_pair,declared_component,labeled_component
+2023,2,1,N:30.7896 E:103.936,30.7896000 103.9360000,P0233,0.0,matched,Region5-Humic acid-like,humic_like,255,450,255.0,450.0,strict_valid,,0,1,1,0,1,1,1
+2023,2,2,N:30.7896 E:103.936,30.7896000 103.9360000,P0233,0.0,matched,Region5-Humic acid-like,humic_like,315,450,315.0,450.0,strict_valid,,0,1,1,0,1,1,1
+2023,2,3,N:30.7896 E:103.936,30.7896000 103.9360000,P0233,0.0,matched,Region1-Aromatic Protein1,protein_like,250,300,250.0,300.0,strict_valid,,0,1,1,0,1,1,1
+2023,3,1,N:30.7510 E:103.9176,30.7510000 103.9176000,P0211,0.0,matched,Region3-Fulvic acid-like,fulvic_like,250,410,250.0,410.0,strict_valid,,0,1,1,0,1,1,1
+2023,3,2,N:30.7510 E:103.9176,30.7510000 103.9176000,P0211,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,275,325,275.0,325.0,strict_valid,,0,1,1,0,1,1,1
+2023,4,1,N:30.7483 E:103.9468,30.7483000 103.9468000,P0210,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,275,300,275.0,300.0,strict_valid,,0,1,1,0,1,1,1
+2023,4,2,N:30.7483 E:103.9468,30.7483000 103.9468000,P0210,0.0,matched,Region5-Humic acid-like,humic_like,260,470,260.0,470.0,strict_valid,,0,1,1,0,1,1,1
+2023,4,3,N:30.7483 E:103.9468,30.7483000 103.9468000,P0210,0.0,matched,Region5-Humic acid-like,humic_like,310,400,310.0,400.0,strict_valid,,0,1,1,0,1,1,1
+2023,5,1,N:30.7282 E:103.9136,30.7282000 103.9136000,P0198,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,280,300,280.0,300.0,strict_valid,,0,1,1,0,1,1,1
+2023,5,2,N:30.7282 E:103.9136,30.7282000 103.9136000,P0198,0.0,matched,Region5-Humic acid-like,humic_like,260,400,260.0,400.0,strict_valid,,0,1,1,0,1,1,1
+2023,6,1,N:30.7879 E:103.9378,30.7879000 103.9378000,P0227,0.0,matched,Region3-Fulvic acid-like,fulvic_like,250,410,250.0,410.0,strict_valid,,0,1,1,0,1,1,1
+2023,6,2,N:30.7879 E:103.9378,30.7879000 103.9378000,P0227,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,275,300,275.0,300.0,strict_valid,,0,1,1,0,1,1,1
+2023,7,1,N:30.7891 E:103.8985,30.7891000 103.8985000,P0231,0.0,matched,Region3-Fulvic acid-like,fulvic_like,250,420,250.0,420.0,strict_valid,,0,1,1,0,1,1,1
+2023,7,2,N:30.7891 E:103.8985,30.7891000 103.8985000,P0231,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,275,300,275.0,300.0,strict_valid,,0,1,1,0,1,1,1
+2023,8,1,N:30.7638 E:103.9288,30.7638000 103.9288000,P0218,0.0,matched,Region5-Humic acid-like,humic_like,260,410,260.0,410.0,strict_valid,,0,1,1,0,1,1,1
+2023,8,2,N:30.7638 E:103.9288,30.7638000 103.9288000,P0218,0.0,matched,Region1-Aromatic Protein1,protein_like,250,320,250.0,320.0,strict_valid,,0,1,1,0,1,1,1
+2023,9,1,N:30.7628 E:103.9056,30.7628000 103.9056000,P0216,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,275,350,275.0,350.0,strict_valid,,0,1,1,0,1,1,1
+2023,9,2,N:30.7628 E:103.9056,30.7628000 103.9056000,P0216,0.0,matched,Region3-Fulvic acid-like,fulvic_like,240,400,240.0,400.0,strict_valid,,0,1,1,0,1,1,1
+2023,10,1,N:30.7280 E:103.9650,30.7280000 103.9650000,P0197,0.0,matched,Region3-Fulvic acid-like,fulvic_like,240,430,240.0,430.0,strict_valid,,0,1,1,0,1,1,1
+2023,10,2,N:30.7280 E:103.9650,30.7280000 103.9650000,P0197,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,275,350,275.0,350.0,strict_valid,,0,1,1,0,1,1,1
+2023,10,3,N:30.7280 E:103.9650,30.7280000 103.9650000,P0197,0.0,matched,Region5-Humic acid-like,humic_like,280,420,280.0,420.0,strict_valid,,0,1,1,0,1,1,1
+2023,11,1,N:30.7473 E:104.0041,30.7473000 104.0041000,P0209,0.0,matched,Region3-Fulvic acid-like,fulvic_like,230,440,230.0,440.0,strict_valid,,0,1,1,0,1,1,1
+2023,11,2,N:30.7473 E:104.0041,30.7473000 104.0041000,P0209,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,275,310,275.0,310.0,strict_valid,,0,1,1,0,1,1,1
+2023,12,1,N:30.7217 E:104.1296,30.7217000 104.1296000,P0191,0.0,matched,Region3-Fulvic acid-like,fulvic_like,230,430,230.0,430.0,strict_valid,,0,1,1,0,1,1,1
+2023,12,2,N:30.7217 E:104.1296,30.7217000 104.1296000,P0191,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,275,320,275.0,320.0,strict_valid,,0,1,1,0,1,1,1
+2023,13,1,N:30.6584 E:104.1263,30.6584000 104.1263000,P0133,0.0,matched,Region3-Fulvic acid-like,fulvic_like,250,390,250.0,390.0,strict_valid,,0,1,1,0,1,1,1
+2023,13,2,N:30.6584 E:104.1263,30.6584000 104.1263000,P0133,0.0,matched,Region2-Aromatic Protein2,protein_like,250,340,250.0,340.0,strict_valid,,0,1,1,0,1,1,1
+2023,14,1,N:30.6884 E:104.0037,30.6884000 104.0037000,P0164,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,275,300,275.0,300.0,strict_valid,,0,1,1,0,1,1,1
+2023,14,2,N:30.6884 E:104.0037,30.6884000 104.0037000,P0164,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,275,330,275.0,330.0,strict_valid,,0,1,1,0,1,1,1
+2023,15,1,N:30.7090 E:104.009,30.7090000 104.0090000,P0181,0.0,matched,Region1-Aromatic Protein1,protein_like,250,330,250.0,330.0,strict_valid,,0,1,1,0,1,1,1
+2023,15,2,N:30.7090 E:104.009,30.7090000 104.0090000,P0181,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,275,320,275.0,320.0,strict_valid,,0,1,1,0,1,1,1
+2023,16,1,N:30.7457 E:104.0621,30.7457000 104.0621000,P0208,0.0,matched,Region1-Aromatic Protein1,protein_like,240,330,240.0,330.0,strict_valid,,0,1,1,0,1,1,1
+2023,16,2,N:30.7457 E:104.0621,30.7457000 104.0621000,P0208,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,275,300,275.0,300.0,strict_valid,,0,1,1,0,1,1,1
+2023,16,3,N:30.7457 E:104.0621,30.7457000 104.0621000,P0208,0.0,matched,,,375,400,375.0,400.0,strict_valid,,0,1,1,0,1,1,0
+2023,17,1,N:30.7123 E:104.1475,30.7123000 104.1475000,P0182,0.0,matched,Region2-Aromatic Protein2,protein_like,245,380,245.0,380.0,strict_valid,,0,1,1,0,1,1,1
+2023,17,2,N:30.7123 E:104.1475,30.7123000 104.1475000,P0182,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,275,340,275.0,340.0,strict_valid,,0,1,1,0,1,1,1
+2023,17,3,N:30.7123 E:104.1475,30.7123000 104.1475000,P0182,0.0,matched,Region5-Humic acid-like,humic_like,280,410,280.0,410.0,strict_valid,,0,1,1,0,1,1,1
+2023,18,1,N:30.6645 E:104.9825,30.6645000 104.9825000,P0147,0.0,matched,Region5-Humic acid-like,humic_like,320,400,320.0,400.0,strict_valid,,0,1,1,0,1,1,1
+2023,18,2,N:30.6645 E:104.9825,30.6645000 104.9825000,P0147,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,275,310,275.0,310.0,strict_valid,,0,1,1,0,1,1,1
+2023,18,3,N:30.6645 E:104.9825,30.6645000 104.9825000,P0147,0.0,matched,Region5-Humic acid-like,humic_like,270,470,270.0,470.0,strict_valid,,0,1,1,0,1,1,1
+2023,19,1,N:30.6730 E:103.9296,30.6730000 103.9296000,P0158,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,285,320,285.0,320.0,strict_valid,,0,1,1,0,1,1,1
+2023,19,2,N:30.6730 E:103.9296,30.6730000 103.9296000,P0158,0.0,matched,Region2-Aromatic Protein2,protein_like,250,370,250.0,370.0,strict_valid,,0,1,1,0,1,1,1
+2023,19,3,N:30.6730 E:103.9296,30.6730000 103.9296000,P0158,0.0,matched,Region5-Humic acid-like,humic_like,260,420,260.0,420.0,strict_valid,,0,1,1,0,1,1,1
+2023,20,1,N:30.6678 E:103.9201,30.6678000 103.9201000,P0149,0.0,matched,Region1-Aromatic Protein1,protein_like,250,320,250.0,320.0,strict_valid,,0,1,1,0,1,1,1
+2023,20,2,N:30.6678 E:103.9201,30.6678000 103.9201000,P0149,0.0,matched,Region2-Aromatic Protein2,protein_like,240,380,240.0,380.0,strict_valid,,0,1,1,0,1,1,1
+2023,21,1,N:30.6788 E:103.9805,30.6788000 103.9805000,P0160,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,275,305,275.0,305.0,strict_valid,,0,1,1,0,1,1,1
+2023,21,2,N:30.6788 E:103.9805,30.6788000 103.9805000,P0160,0.0,matched,Region5-Humic acid-like,humic_like,260,420,260.0,420.0,strict_valid,,0,1,1,0,1,1,1
+2023,22,1,N:30.6518 E:103.9681,30.6518000 103.9681000,P0128,0.0,matched,Region5-Humic acid-like,humic_like,325,400,325.0,400.0,strict_valid,,0,1,1,0,1,1,1
+2023,22,2,N:30.6518 E:103.9681,30.6518000 103.9681000,P0128,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,280,325,280.0,325.0,strict_valid,,0,1,1,0,1,1,1
+2023,23,1,N:30.6587 E:103.9838,30.6587000 103.9838000,P0135,0.0,matched,Region5-Humic acid-like,humic_like,320,400,320.0,400.0,strict_valid,,0,1,1,0,1,1,1
+2023,23,2,N:30.6587 E:103.9838,30.6587000 103.9838000,P0135,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,275,310,275.0,310.0,strict_valid,,0,1,1,0,1,1,1
+2023,23,3,N:30.6587 E:103.9838,30.6587000 103.9838000,P0135,0.0,matched,Region3-Fulvic acid-like,fulvic_like,250,390,250.0,390.0,strict_valid,,0,1,1,0,1,1,1
+2023,24,1,N:30.6473 E:104.0813,30.6473000 104.0813000,P0121,0.0,matched,Region1-Aromatic Protein1,protein_like,250,330,250.0,330.0,strict_valid,,0,1,1,0,1,1,1
+2023,24,2,N:30.6473 E:104.0813,30.6473000 104.0813000,P0121,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,275,320,275.0,320.0,strict_valid,,0,1,1,0,1,1,1
+2023,25,1,N:30.6478 E:103.9587,30.6478000 103.9587000,P0123,0.0,matched,Region3-Fulvic acid-like,fulvic_like,225,400,225.0,400.0,strict_valid,,0,1,1,0,1,1,1
+2023,25,2,N:30.6478 E:103.9587,30.6478000 103.9587000,P0123,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,275,300,275.0,300.0,strict_valid,,0,1,1,0,1,1,1
+2023,26,1,N:30.6184 E:103.9875,30.6184000 103.9875000,P0096,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,275,300,275.0,300.0,strict_valid,,0,1,1,0,1,1,1
+2023,26,2,N:30.6184 E:103.9875,30.6184000 103.9875000,P0096,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,275,320,275.0,320.0,strict_valid,,0,1,1,0,1,1,1
+2023,27,1,N:30.5884 E:104.009,30.5884000 104.0090000,P0078,0.0,matched,Region2-Aromatic Protein2,protein_like,225,370,225.0,370.0,strict_valid,,0,1,1,0,1,1,1
+2023,27,2,N:30.5884 E:104.009,30.5884000 104.0090000,P0078,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,275,310,275.0,310.0,strict_valid,,0,1,1,0,1,1,1
+2023,27,3,N:30.5884 E:104.009,30.5884000 104.0090000,P0078,0.0,matched,Region5-Humic acid-like,humic_like,325,400,325.0,400.0,strict_valid,,0,1,1,0,1,1,1
+2023,28,1,N:30.6047 E:104.0818,30.6047000 104.0818000,P0093,0.0,matched,Region3-Fulvic acid-like,fulvic_like,250,400,250.0,400.0,strict_valid,,0,1,1,0,1,1,1
+2023,28,2,N:30.6047 E:104.0818,30.6047000 104.0818000,P0093,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,260,300,260.0,300.0,strict_valid,,0,1,1,0,1,1,1
+2023,28,3,N:30.6047 E:104.0818,30.6047000 104.0818000,P0093,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,275,300,275.0,300.0,strict_valid,,0,1,1,0,1,1,1
+2023,29,1,N:30.6016 E:104.0785,30.6016000 104.0785000,P0092,0.0,matched,Region3-Fulvic acid-like,fulvic_like,250,420,250.0,420.0,strict_valid,,0,1,1,0,1,1,1
+2023,29,2,N:30.6016 E:104.0785,30.6016000 104.0785000,P0092,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,275,300,275.0,300.0,strict_valid,,0,1,1,0,1,1,1
+2023,29,3,N:30.6016 E:104.0785,30.6016000 104.0785000,P0092,0.0,matched,Region5-Humic acid-like,humic_like,325,400,325.0,400.0,strict_valid,,0,1,1,0,1,1,1
+2023,30,1,N:30.7147 E:104.1561,30.7147000 104.1561000,P0183,0.0,matched,Region5-Humic acid-like,humic_like,260,400,260.0,400.0,strict_valid,,0,1,1,0,1,1,1
+2023,30,2,N:30.7147 E:104.1561,30.7147000 104.1561000,P0183,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,275,310,275.0,310.0,strict_valid,,0,1,1,0,1,1,1
+2023,31,1,N:30.7167 E:104.1561,30.7167000 104.1561000,P0187,0.0,matched,Region5-Humic acid-like,humic_like,340,410,340.0,410.0,strict_valid,,0,1,1,0,1,1,1
+2023,31,2,N:30.7167 E:104.1561,30.7167000 104.1561000,P0187,0.0,matched,,,0,0,0.0,0.0,obvious_artifact,zero_zero_pair,1,0,0,0,1,1,0
+2023,32,1,N:30.7338 E:103.9828,30.7338000 103.9828000,P0203,0.0,matched,Region5-Humic acid-like,humic_like,275,420,275.0,420.0,strict_valid,,0,1,1,0,1,1,1
+2023,32,2,N:30.7338 E:103.9828,30.7338000 103.9828000,P0203,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,280,310,280.0,310.0,strict_valid,,0,1,1,0,1,1,1
+2023,33,1,N:30.6712 E:104.1290,30.6712000 104.1290000,P0154,0.0,matched,Region3-Fulvic acid-like,fulvic_like,250,400,250.0,400.0,strict_valid,,0,1,1,0,1,1,1
+2023,33,2,N:30.6712 E:104.1290,30.6712000 104.1290000,P0154,0.0,matched,Region2-Aromatic Protein2,protein_like,250,380,250.0,380.0,strict_valid,,0,1,1,0,1,1,1
+2023,34,1,N:30.7186 E:104.0486,30.7186000 104.0486000,P0189,0.0,matched,Region3-Fulvic acid-like,fulvic_like,245,425,245.0,425.0,strict_valid,,0,1,1,0,1,1,1
+2023,34,2,N:30.7186 E:104.0486,30.7186000 104.0486000,P0189,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,275,310,275.0,310.0,strict_valid,,0,1,1,0,1,1,1
+2023,35,1,N:30.7220 E:104.1303,30.7220000 104.1303000,P0192,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,275,300,275.0,300.0,strict_valid,,0,1,1,0,1,1,1
+2023,35,2,N:30.7220 E:104.1303,30.7220000 104.1303000,P0192,0.0,matched,Region5-Humic acid-like,humic_like,270,420,270.0,420.0,strict_valid,,0,1,1,0,1,1,1
+2023,36,1,N:30.6587 E:103.9888,30.6587000 103.9888000,P0137,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,280,300,280.0,300.0,strict_valid,,0,1,1,0,1,1,1
+2023,36,2,N:30.6587 E:103.9888,30.6587000 103.9888000,P0137,0.0,matched,Region3-Fulvic acid-like,fulvic_like,245,400,245.0,400.0,strict_valid,,0,1,1,0,1,1,1
+2023,37,1,N:30.6479 E:103.8552,30.6479000 103.8552000,P0124,0.0,matched,Region5-Humic acid-like,humic_like,335,410,335.0,410.0,strict_valid,,0,1,1,0,1,1,1
+2023,37,2,N:30.6479 E:103.8552,30.6479000 103.8552000,P0124,0.0,matched,Region3-Fulvic acid-like,fulvic_like,250,470,250.0,470.0,strict_valid,,0,1,1,0,1,1,1
+2023,37,3,N:30.6479 E:103.8552,30.6479000 103.8552000,P0124,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,280,300,280.0,300.0,strict_valid,,0,1,1,0,1,1,1
+2023,38,1,N:30.7336 E:103.7925,30.7336000 103.7925000,P0202,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,280,300,280.0,300.0,strict_valid,,0,1,1,0,1,1,1
+2023,38,2,N:30.7336 E:103.7925,30.7336000 103.7925000,P0202,0.0,matched,Region5-Humic acid-like,humic_like,265,450,265.0,450.0,strict_valid,,0,1,1,0,1,1,1
+2023,39,1,N:30.7167 E:103.8353,30.7167000 103.8353000,P0184,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,285,350,285.0,350.0,strict_valid,,0,1,1,0,1,1,1
+2023,39,2,N:30.7167 E:103.8353,30.7167000 103.8353000,P0184,0.0,matched,Region3-Fulvic acid-like,fulvic_like,250,400,250.0,400.0,strict_valid,,0,1,1,0,1,1,1
+2023,40,1,N:30.6454 E:103.8571,30.6454000 103.8571000,P0118,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,280,310,280.0,310.0,strict_valid,,0,1,1,0,1,1,1
+2023,40,2,N:30.6454 E:103.8571,30.6454000 103.8571000,P0118,0.0,matched,Region5-Humic acid-like,humic_like,255,410,255.0,410.0,strict_valid,,0,1,1,0,1,1,1
+2023,41,1,N:30.7378 E:103.8649,30.7378000 103.8649000,P0205,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,285,305,285.0,305.0,strict_valid,,0,1,1,0,1,1,1
+2023,41,2,N:30.7378 E:103.8649,30.7378000 103.8649000,P0205,0.0,matched,Region5-Humic acid-like,humic_like,260,410,260.0,410.0,strict_valid,,0,1,1,0,1,1,1
+2023,41,3,N:30.7378 E:103.8649,30.7378000 103.8649000,P0205,0.0,matched,Region5-Humic acid-like,humic_like,320,405,320.0,405.0,strict_valid,,0,1,1,0,1,1,1
+2023,42,1,N:30.6480 E:103.8553,30.6480000 103.8553000,P0125,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,280,350,280.0,350.0,strict_valid,,0,1,1,0,1,1,1
+2023,42,2,N:30.6480 E:103.8553,30.6480000 103.8553000,P0125,0.0,matched,Region5-Humic acid-like,humic_like,325,410,325.0,410.0,strict_valid,,0,1,1,0,1,1,1
+2023,42,3,N:30.6480 E:103.8553,30.6480000 103.8553000,P0125,0.0,matched,Region3-Fulvic acid-like,fulvic_like,250,420,250.0,420.0,strict_valid,,0,1,1,0,1,1,1
+2023,43,1,N:30.8537 E:103.8141,30.8537000 103.8141000,P0245,0.0,matched,Region3-Fulvic acid-like,fulvic_like,250,400,250.0,400.0,strict_valid,,0,1,1,0,1,1,1
+2023,43,2,N:30.8537 E:103.8141,30.8537000 103.8141000,P0245,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,280,300,280.0,300.0,strict_valid,,0,1,1,0,1,1,1
+2023,44,1,N:30.7050 E:103.8204,30.7050000 103.8204000,P0178,0.0,matched,Region5-Humic acid-like,humic_like,320,405,320.0,405.0,strict_valid,,0,1,1,0,1,1,1
+2023,44,2,N:30.7050 E:103.8204,30.7050000 103.8204000,P0178,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,275,315,275.0,315.0,strict_valid,,0,1,1,0,1,1,1
+2023,44,3,N:30.7050 E:103.8204,30.7050000 103.8204000,P0178,0.0,matched,Region3-Fulvic acid-like,fulvic_like,250,410,250.0,410.0,strict_valid,,0,1,1,0,1,1,1
+2023,45,1,N:30.7286 E:103.8579,30.7286000 103.8579000,P0200,0.0,matched,Region1-Aromatic Protein1,protein_like,235,300,235.0,300.0,strict_valid,,0,1,1,0,1,1,1
+2023,45,2,N:30.7286 E:103.8579,30.7286000 103.8579000,P0200,0.0,matched,Region3-Fulvic acid-like,fulvic_like,240,405,240.0,405.0,strict_valid,,0,1,1,0,1,1,1
+2023,45,3,N:30.7286 E:103.8579,30.7286000 103.8579000,P0200,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,280,300,280.0,300.0,strict_valid,,0,1,1,0,1,1,1
+2023,46,1,N:30.7299 E:103.8734,30.7299000 103.8734000,P0201,0.0,matched,Region5-Humic acid-like,humic_like,325,410,325.0,410.0,strict_valid,,0,1,1,0,1,1,1
+2023,46,2,N:30.7299 E:103.8734,30.7299000 103.8734000,P0201,0.0,matched,Region3-Fulvic acid-like,fulvic_like,240,420,240.0,420.0,strict_valid,,0,1,1,0,1,1,1
+2023,46,3,N:30.7299 E:103.8734,30.7299000 103.8734000,P0201,0.0,matched,Region2-Aromatic Protein2,protein_like,240,350,240.0,350.0,strict_valid,,0,1,1,0,1,1,1
+2023,47,1,N:30.7049 E:103.8201,30.7049000 103.8201000,P0174,0.0,matched,Region5-Humic acid-like,humic_like,310,400,310.0,400.0,strict_valid,,0,1,1,0,1,1,1
+2023,47,2,N:30.7049 E:103.8201,30.7049000 103.8201000,P0174,0.0,matched,Region3-Fulvic acid-like,fulvic_like,245,400,245.0,400.0,strict_valid,,0,1,1,0,1,1,1
+2023,47,3,N:30.7049 E:103.8201,30.7049000 103.8201000,P0174,0.0,matched,Region2-Aromatic Protein2,protein_like,230,335,230.0,335.0,strict_valid,,0,1,1,0,1,1,1
+2023,48,1,N:30.7086 E:103.8440,30.7086000 103.8440000,P0180,0.0,matched,,,280,425,280.0,425.0,strict_valid,,0,1,1,0,1,1,0
+2023,48,2,N:30.7086 E:103.8440,30.7086000 103.8440000,P0180,0.0,matched,Region3-Fulvic acid-like,fulvic_like,230,405,230.0,405.0,strict_valid,,0,1,1,0,1,1,1
+2023,48,3,N:30.7086 E:103.8440,30.7086000 103.8440000,P0180,0.0,matched,,,230,250,230.0,250.0,strict_valid,,0,1,1,0,1,1,0
+2023,49,1,N:30.54099 E:104.05138,30.5409900 104.0513800,P0039,0.0022177691498997225,matched,Region5-Humic acid-like,humic_like,325,405,325.0,405.0,strict_valid,,0,1,1,0,1,1,1
+2023,49,2,N:30.54099 E:104.05138,30.5409900 104.0513800,P0039,0.0022177691498997225,matched,Region3-Fulvic acid-like,fulvic_like,250,420,250.0,420.0,strict_valid,,0,1,1,0,1,1,1
+2023,50,1,N:30.5673 E:104.0644,30.5673000 104.0644000,P0059,0.0,matched,Region3-Fulvic acid-like,fulvic_like,250,400,250.0,400.0,strict_valid,,0,1,1,0,1,1,1
+2023,50,2,N:30.5673 E:104.0644,30.5673000 104.0644000,P0059,0.0,matched,,,280,380,280.0,380.0,strict_valid,,0,1,1,0,1,1,0
+2023,50,3,N:30.5673 E:104.0644,30.5673000 104.0644000,P0059,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,275,300,275.0,300.0,strict_valid,,0,1,1,0,1,1,1
+2023,51,1,N:l30.5585 E:104.0678,30.5585000 104.0678000,P0046,0.0,matched,Region5-Humic acid-like,humic_like,310,400,310.0,400.0,strict_valid,,0,1,1,0,1,1,1
+2023,51,2,N:l30.5585 E:104.0678,30.5585000 104.0678000,P0046,0.0,matched,Region3-Fulvic acid-like,fulvic_like,250,410,250.0,410.0,strict_valid,,0,1,1,0,1,1,1
+2023,51,3,N:l30.5585 E:104.0678,30.5585000 104.0678000,P0046,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,275,300,275.0,300.0,strict_valid,,0,1,1,0,1,1,1
+2023,52,1,N:30.5688 E:104.0891,30.5688000 104.0891000,P0067,0.0,matched,Region5-Humic acid-like,humic_like,275,385,275.0,385.0,strict_valid,,0,1,1,0,1,1,1
+2023,52,2,N:30.5688 E:104.0891,30.5688000 104.0891000,P0067,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,275,345,275.0,345.0,strict_valid,,0,1,1,0,1,1,1
+2023,53,1,N:30.5667 E:104.1112,30.5667000 104.1112000,P0051,0.0,matched,Region5-Humic acid-like,humic_like,275,400,275.0,400.0,strict_valid,,0,1,1,0,1,1,1
+2023,53,2,N:30.5667 E:104.1112,30.5667000 104.1112000,P0051,0.0,matched,Region5-Humic acid-like,humic_like,325,400,325.0,400.0,strict_valid,,0,1,1,0,1,1,1
+2023,54,1,N:30.5401 E:104.0511,30.5401000 104.0511000,P0032,0.0,matched,Region5-Humic acid-like,humic_like,325,400,325.0,400.0,strict_valid,,0,1,1,0,1,1,1
+2023,54,2,N:30.5401 E:104.0511,30.5401000 104.0511000,P0032,0.0,matched,Region3-Fulvic acid-like,fulvic_like,250,400,250.0,400.0,strict_valid,,0,1,1,0,1,1,1
+2023,54,3,N:30.5401 E:104.0511,30.5401000 104.0511000,P0032,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,275,300,275.0,300.0,strict_valid,,0,1,1,0,1,1,1
+2023,55,1,N:30.5534 E:104.0486,30.5534000 104.0486000,P0044,0.0,matched,Region3-Fulvic acid-like,fulvic_like,250,395,250.0,395.0,strict_valid,,0,1,1,0,1,1,1
+2023,55,2,N:30.5534 E:104.0486,30.5534000 104.0486000,P0044,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,275,320,275.0,320.0,strict_valid,,0,1,1,0,1,1,1
+2023,56,1,N:30.5705 E:104.15475,30.5705000 104.1547500,P0069,0.004799999998795101,matched,Region5-Humic acid-like,humic_like,275,400,275.0,400.0,strict_valid,,0,1,1,0,1,1,1
+2023,56,2,N:30.5705 E:104.15475,30.5705000 104.1547500,P0069,0.004799999998795101,matched,Region5-Humic acid-like,humic_like,320,390,320.0,390.0,strict_valid,,0,1,1,0,1,1,1
+2023,56,3,N:30.5705 E:104.15475,30.5705000 104.1547500,P0069,0.004799999998795101,matched,Region5-Humic acid-like,humic_like,330,400,330.0,400.0,strict_valid,,0,1,1,0,1,1,1
+2023,57,1,N:30.6315 E:104.1133,30.6315000 104.1133000,P0106,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,275,300,275.0,300.0,strict_valid,,0,1,1,0,1,1,1
+2023,57,2,N:30.6315 E:104.1133,30.6315000 104.1133000,P0106,0.0,matched,Region3-Fulvic acid-like,fulvic_like,230,400,230.0,400.0,strict_valid,,0,1,1,0,1,1,1
+2023,58,1,N:30.5670 E:104.1135,30.5670000 104.1135000,P0056,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,275,300,275.0,300.0,strict_valid,,0,1,1,0,1,1,1
+2023,58,2,N:30.5670 E:104.1135,30.5670000 104.1135000,P0056,0.0,matched,Region3-Fulvic acid-like,fulvic_like,250,400,250.0,400.0,strict_valid,,0,1,1,0,1,1,1
+2023,58,3,N:30.5670 E:104.1135,30.5670000 104.1135000,P0056,0.0,matched,Region5-Humic acid-like,humic_like,310,400,310.0,400.0,strict_valid,,0,1,1,0,1,1,1
+2023,59,1,N:30.5678 E:104.0390,30.5678000 104.0390000,P0061,0.0,matched,Region5-Humic acid-like,humic_like,260,400,260.0,400.0,strict_valid,,0,1,1,0,1,1,1
+2023,59,2,N:30.5678 E:104.0390,30.5678000 104.0390000,P0061,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,275,320,275.0,320.0,strict_valid,,0,1,1,0,1,1,1
+2023,60,1,N:30.5752 E:104.1376,30.5752000 104.1376000,P0071,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,260,380,260.0,380.0,strict_valid,,0,1,1,0,1,1,1
+2023,61,1,N:30.6195 E:104.1067,30.6195000 104.1067000,P0097,0.0,matched,Region5-Humic acid-like,humic_like,320,400,320.0,400.0,strict_valid,,0,1,1,0,1,1,1
+2023,61,2,N:30.6195 E:104.1067,30.6195000 104.1067000,P0097,0.0,matched,Region3-Fulvic acid-like,fulvic_like,230,410,230.0,410.0,strict_valid,,0,1,1,0,1,1,1
+2023,61,3,N:30.6195 E:104.1067,30.6195000 104.1067000,P0097,0.0,matched,Region2-Aromatic Protein2,protein_like,230,350,230.0,350.0,strict_valid,,0,1,1,0,1,1,1
+2023,62,1,N:30.695 E:104.091,30.6950000 104.0910000,P0168,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,275,300,275.0,300.0,strict_valid,,0,1,1,0,1,1,1
+2023,62,2,N:30.695 E:104.091,30.6950000 104.0910000,P0168,0.0,matched,Region2-Aromatic Protein2,protein_like,240,360,240.0,360.0,strict_valid,,0,1,1,0,1,1,1
+2023,62,3,N:30.695 E:104.091,30.6950000 104.0910000,P0168,0.0,matched,Region2-Aromatic Protein2,protein_like,240,380,240.0,380.0,strict_valid,,0,1,1,0,1,1,1
+2023,63,1,N:30.645 E:104.081,30.6450000 104.0810000,P0115,0.0,matched,Region5-Humic acid-like,humic_like,320,400,320.0,400.0,strict_valid,,0,1,1,0,1,1,1
+2023,63,2,N:30.645 E:104.081,30.6450000 104.0810000,P0115,0.0,matched,Region3-Fulvic acid-like,fulvic_like,245,405,245.0,405.0,strict_valid,,0,1,1,0,1,1,1
+2023,63,3,N:30.645 E:104.081,30.6450000 104.0810000,P0115,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,275,300,275.0,300.0,strict_valid,,0,1,1,0,1,1,1
+2023,64,1,N:30.6319 E:104.0387,30.6319000 104.0387000,P0110,0.0,matched,Region3-Fulvic acid-like,fulvic_like,225,410,225.0,410.0,strict_valid,,0,1,1,0,1,1,1
+2023,64,2,N:30.6319 E:104.0387,30.6319000 104.0387000,P0110,0.0,matched,Region2-Aromatic Protein2,protein_like,225,370,225.0,370.0,strict_valid,,0,1,1,0,1,1,1
+2023,64,3,N:30.6319 E:104.0387,30.6319000 104.0387000,P0110,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,275,350,275.0,350.0,strict_valid,,0,1,1,0,1,1,1
+2023,65,1,N:30.6547 E:104.0228,30.6547000 104.0228000,P0130,0.0,matched,Region5-Humic acid-like,humic_like,325,400,325.0,400.0,strict_valid,,0,1,1,0,1,1,1
+2023,65,2,N:30.6547 E:104.0228,30.6547000 104.0228000,P0130,0.0,matched,Region3-Fulvic acid-like,fulvic_like,250,405,250.0,405.0,strict_valid,,0,1,1,0,1,1,1
+2023,65,3,N:30.6547 E:104.0228,30.6547000 104.0228000,P0130,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,275,305,275.0,305.0,strict_valid,,0,1,1,0,1,1,1
+2023,66,1,N:30.671 E:104.418,30.6710000 104.4180000,P0152,0.0,matched,Region5-Humic acid-like,humic_like,325,405,325.0,405.0,strict_valid,,0,1,1,0,1,1,1
+2023,66,2,N:30.671 E:104.418,30.6710000 104.4180000,P0152,0.0,matched,Region3-Fulvic acid-like,fulvic_like,250,405,250.0,405.0,strict_valid,,0,1,1,0,1,1,1
+2023,66,3,N:30.671 E:104.418,30.6710000 104.4180000,P0152,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,275,300,275.0,300.0,strict_valid,,0,1,1,0,1,1,1
+2023,67,1,N:30.700 E:104.089,30.7000000 104.0890000,P0170,0.0,matched,Region5-Humic acid-like,humic_like,325,400,325.0,400.0,strict_valid,,0,1,1,0,1,1,1
+2023,67,2,N:30.700 E:104.089,30.7000000 104.0890000,P0170,0.0,matched,Region5-Humic acid-like,humic_like,260,405,260.0,405.0,strict_valid,,0,1,1,0,1,1,1
+2023,68,1,N:30.661 E:104.025,30.6610000 104.0250000,P0140,0.0,matched,Region5-Humic acid-like,humic_like,330,420,330.0,420.0,strict_valid,,0,1,1,0,1,1,1
+2023,68,2,N:30.661 E:104.025,30.6610000 104.0250000,P0140,0.0,matched,Region5-Humic acid-like,humic_like,255,420,255.0,420.0,strict_valid,,0,1,1,0,1,1,1
+2023,68,3,N:30.661 E:104.025,30.6610000 104.0250000,P0140,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,260,340,260.0,340.0,strict_valid,,0,1,1,0,1,1,1
+2023,69,1,N:30.672 E:104.05,30.6720000 104.0500000,P0155,0.0,matched,Region3-Fulvic acid-like,fulvic_like,230,405,230.0,405.0,strict_valid,,0,1,1,0,1,1,1
+2023,69,2,N:30.672 E:104.05,30.6720000 104.0500000,P0155,0.0,matched,Region2-Aromatic Protein2,protein_like,240,370,240.0,370.0,strict_valid,,0,1,1,0,1,1,1
+2023,69,3,N:30.672 E:104.05,30.6720000 104.0500000,P0155,0.0,matched,,,275,380,275.0,380.0,strict_valid,,0,1,1,0,1,1,0
+2023,70,1,N:30.6797 E:104.075,30.6797000 104.0750000,P0163,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,280,300,280.0,300.0,strict_valid,,0,1,1,0,1,1,1
+2023,70,2,N:30.6797 E:104.075,30.6797000 104.0750000,P0163,0.0,matched,Region3-Fulvic acid-like,fulvic_like,230,405,230.0,405.0,strict_valid,,0,1,1,0,1,1,1
+2023,70,3,N:30.6797 E:104.075,30.6797000 104.0750000,P0163,0.0,matched,Region1-Aromatic Protein1,protein_like,230,300,230.0,300.0,strict_valid,,0,1,1,0,1,1,1
+2023,71,1,N:30.663 E:104.04,30.6630000 104.0400000,P0143,0.0,matched,Region3-Fulvic acid-like,fulvic_like,250,420,250.0,420.0,strict_valid,,0,1,1,0,1,1,1
+2023,71,2,N:30.663 E:104.04,30.6630000 104.0400000,P0143,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,280,350,280.0,350.0,strict_valid,,0,1,1,0,1,1,1
+2023,72,1,N:30.337 E:103.993,30.3370000 103.9930000,P0012,0.0,matched,Region5-Humic acid-like,humic_like,310,480,310.0,480.0,strict_valid,,0,1,1,0,1,1,1
+2023,72,2,N:30.337 E:103.993,30.3370000 103.9930000,P0012,0.0,matched,Region5-Humic acid-like,humic_like,275,430,275.0,430.0,strict_valid,,0,1,1,0,1,1,1
+2023,72,3,N:30.337 E:103.993,30.3370000 103.9930000,P0012,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,275,310,275.0,310.0,strict_valid,,0,1,1,0,1,1,1
+2023,73,1,N:30.530 E:104.096,30.5300000 104.0960000,P0030,0.0,matched,Region5-Humic acid-like,humic_like,335,400,335.0,400.0,strict_valid,,0,1,1,0,1,1,1
+2023,73,2,N:30.530 E:104.096,30.5300000 104.0960000,P0030,0.0,matched,Region5-Humic acid-like,humic_like,260,450,260.0,450.0,strict_valid,,0,1,1,0,1,1,1
+2023,74,1,N:30.625 E:103.921,30.6250000 103.9210000,P0099,0.0,matched,Region5-Humic acid-like,humic_like,310,405,310.0,405.0,strict_valid,,0,1,1,0,1,1,1
+2023,74,2,N:30.625 E:103.921,30.6250000 103.9210000,P0099,0.0,matched,Region3-Fulvic acid-like,fulvic_like,240,410,240.0,410.0,strict_valid,,0,1,1,0,1,1,1
+2023,74,3,N:30.625 E:103.921,30.6250000 103.9210000,P0099,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,275,300,275.0,300.0,strict_valid,,0,1,1,0,1,1,1
+2023,75,1,N:30.144 E:104.001,30.1440000 104.0010000,P0006,0.0,matched,Region5-Humic acid-like,humic_like,325,400,325.0,400.0,strict_valid,,0,1,1,0,1,1,1
+2023,75,2,N:30.144 E:104.001,30.1440000 104.0010000,P0006,0.0,matched,Region5-Humic acid-like,humic_like,290,400,290.0,400.0,strict_valid,,0,1,1,0,1,1,1
+2023,76,1,N:30.344 E:104.001,30.3440000 104.0010000,P0015,0.0,matched,Region5-Humic acid-like,humic_like,325,410,325.0,410.0,strict_valid,,0,1,1,0,1,1,1
+2023,76,2,N:30.344 E:104.001,30.3440000 104.0010000,P0015,0.0,matched,Region5-Humic acid-like,humic_like,295,415,295.0,415.0,strict_valid,,0,1,1,0,1,1,1
+2023,77,1,N:30.628 E:103.914,30.6280000 103.9140000,P0101,0.0,matched,Region5-Humic acid-like,humic_like,325,410,325.0,410.0,strict_valid,,0,1,1,0,1,1,1
+2023,77,2,N:30.628 E:103.914,30.6280000 103.9140000,P0101,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,275,300,275.0,300.0,strict_valid,,0,1,1,0,1,1,1
+2023,77,3,N:30.628 E:103.914,30.6280000 103.9140000,P0101,0.0,matched,Region3-Fulvic acid-like,fulvic_like,245,405,245.0,405.0,strict_valid,,0,1,1,0,1,1,1
+2023,78,1,N:30.40 E:104.015,30.4000000 104.0150000,P0020,0.0,matched,Region3-Fulvic acid-like,fulvic_like,240,405,240.0,405.0,strict_valid,,0,1,1,0,1,1,1
+2023,78,2,N:30.40 E:104.015,30.4000000 104.0150000,P0020,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,275,300,275.0,300.0,strict_valid,,0,1,1,0,1,1,1
+2023,79,1,N:30.629 E:103.931,30.6290000 103.9310000,P0105,0.0,matched,Region5-Humic acid-like,humic_like,325,410,325.0,410.0,strict_valid,,0,1,1,0,1,1,1
+2023,79,2,N:30.629 E:103.931,30.6290000 103.9310000,P0105,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,275,300,275.0,300.0,strict_valid,,0,1,1,0,1,1,1
+2023,79,3,N:30.629 E:103.931,30.6290000 103.9310000,P0105,0.0,matched,Region3-Fulvic acid-like,fulvic_like,245,405,245.0,405.0,strict_valid,,0,1,1,0,1,1,1
+2023,80,1,N:30.450 E:104.015,30.4500000 104.0150000,P0025,0.0,matched,Region5-Humic acid-like,humic_like,340,400,340.0,400.0,strict_valid,,0,1,1,0,1,1,1
+2023,80,2,N:30.450 E:104.015,30.4500000 104.0150000,P0025,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,275,350,275.0,350.0,strict_valid,,0,1,1,0,1,1,1
+2023,80,3,N:30.450 E:104.015,30.4500000 104.0150000,P0025,0.0,matched,Region5-Humic acid-like,humic_like,270,400,270.0,400.0,strict_valid,,0,1,1,0,1,1,1
+2023,81,1,N:30.370 E:103.969,30.3700000 103.9690000,P0019,0.0,matched,Region5-Humic acid-like,humic_like,330,400,330.0,400.0,strict_valid,,0,1,1,0,1,1,1
+2023,81,2,N:30.370 E:103.969,30.3700000 103.9690000,P0019,0.0,matched,Region3-Fulvic acid-like,fulvic_like,230,410,230.0,410.0,strict_valid,,0,1,1,0,1,1,1
+2023,81,3,N:30.370 E:103.969,30.3700000 103.9690000,P0019,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,255,310,255.0,310.0,strict_valid,,0,1,1,0,1,1,1
+2023,82,1,N:30.341 E:103.992,30.3410000 103.9920000,P0014,0.0,matched,Region5-Humic acid-like,humic_like,340,390,340.0,390.0,strict_valid,,0,1,1,0,1,1,1
+2023,82,2,N:30.341 E:103.992,30.3410000 103.9920000,P0014,0.0,matched,Region5-Humic acid-like,humic_like,280,400,280.0,400.0,strict_valid,,0,1,1,0,1,1,1
+2023,83,1,N:31.625 E:103.914,31.6250000 103.9140000,,77.52176149314454,unmatched,Region5-Humic acid-like,humic_like,340,400,340.0,400.0,strict_valid,,0,1,1,0,1,1,1
+2023,83,2,N:31.625 E:103.914,31.6250000 103.9140000,,77.52176149314454,unmatched,Region4-Soluble microbial by-product-like,microbial_like,275,350,275.0,350.0,strict_valid,,0,1,1,0,1,1,1
+2023,84,1,N:30.6 E:103.9,30.6000000 103.9000000,P0087,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,275,310,275.0,310.0,strict_valid,,0,1,1,0,1,1,1
+2023,84,2,N:30.6 E:103.9,30.6000000 103.9000000,P0087,0.0,matched,Region3-Fulvic acid-like,fulvic_like,240,400,240.0,400.0,strict_valid,,0,1,1,0,1,1,1
+2023,85,1,N:30.428 E:104.002,30.4280000 104.0020000,P0021,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,275,300,275.0,300.0,strict_valid,,0,1,1,0,1,1,1
+2023,85,2,N:30.428 E:104.002,30.4280000 104.0020000,P0021,0.0,matched,Region3-Fulvic acid-like,fulvic_like,250,420,250.0,420.0,strict_valid,,0,1,1,0,1,1,1
+2024,2,1,30.5782 103.8196,30.5782000 103.8196000,P0073,0.0,matched,,,422,431,422.0,431.0,strict_valid,,0,1,1,0,1,1,0
+2024,2,2,30.5782 103.8196,30.5782000 103.8196000,P0073,0.0,matched,,,408,242,408.0,242.0,strict_valid,,1,0,1,0,1,1,0
+2024,2,3,30.5782 103.8196,30.5782000 103.8196000,P0073,0.0,matched,,,520,530,520.0,530.0,out_of_range,ex_above_method_range,0,0,0,0,1,1,0
+2024,3,1,30.6258 103.9143,30.6258000 103.9143000,P0100,0.0,matched,,,331,323,331.0,323.0,strict_valid,,1,0,1,0,1,1,0
+2024,3,2,30.6258 103.9143,30.6258000 103.9143000,P0100,0.0,matched,,,404,395,404.0,395.0,strict_valid,,1,0,1,0,1,1,0
+2024,3,3,30.6258 103.9143,30.6258000 103.9143000,P0100,0.0,matched,,,560,563,560.0,563.0,out_of_range,ex_above_method_range,0,0,0,0,1,1,0
+2024,4,1,30.6454 103.8570,30.6454000 103.8570000,P0117,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,267,257,267.0,257.0,strict_valid,,1,0,1,0,1,1,1
+2024,4,2,30.6454 103.8570,30.6454000 103.8570000,P0117,0.0,matched,,,400,395,400.0,395.0,strict_valid,,1,0,1,0,1,1,0
+2024,5,1,30.7338 103.9828,30.7338000 103.9828000,P0203,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,254,260,254.0,260.0,strict_valid,,0,1,1,0,1,1,1
+2024,5,2,30.7338 103.9828,30.7338000 103.9828000,P0203,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,320,310,320.0,310.0,strict_valid,,1,0,1,0,1,1,1
+2024,5,3,30.7338 103.9828,30.7338000 103.9828000,P0203,0.0,matched,,,562,560,562.0,560.0,out_of_range,ex_above_method_range,1,0,0,0,1,1,0
+2024,6,1,30.3679 104.0319,30.3679000 104.0319000,P0018,0.0,matched,,,250,251,250.0,251.0,strict_valid,,0,1,1,0,1,1,0
+2024,6,2,30.3679 104.0319,30.3679000 104.0319000,P0018,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,320,320,320.0,320.0,strict_valid,,1,0,1,0,1,1,1
+2024,6,3,30.3679 104.0319,30.3679000 104.0319000,P0018,0.0,matched,,,422,425,422.0,425.0,strict_valid,,0,1,1,0,1,1,0
+2024,7,1,30.1468 104.0002,30.1468000 104.0002000,P0007,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,254,287,254.0,287.0,strict_valid,,0,1,1,0,1,1,1
+2024,7,2,30.1468 104.0002,30.1468000 104.0002000,P0007,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,270,290,270.0,290.0,strict_valid,,0,1,1,0,1,1,1
+2024,7,3,30.1468 104.0002,30.1468000 104.0002000,P0007,0.0,matched,,,330,320,330.0,320.0,strict_valid,,1,0,1,0,1,1,0
+2024,7,4,30.1468 104.0002,30.1468000 104.0002000,P0007,0.0,matched,,,359,360,359.0,360.0,strict_valid,,0,1,1,0,1,1,0
+2024,8,1,30.5890 103.9008,30.5890000 103.9008000,P0080,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,300,290,300.0,290.0,strict_valid,,1,0,1,0,1,1,1
+2024,8,2,30.5890 103.9008,30.5890000 103.9008000,P0080,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,320,320,320.0,320.0,strict_valid,,1,0,1,0,1,1,1
+2024,9,1,30.5413 104.0799,30.5413000 104.0799000,P0041,0.0,matched,,,380,242,380.0,242.0,strict_valid,,1,0,1,0,1,1,0
+2024,9,2,30.5413 104.0799,30.5413000 104.0799000,P0041,0.0,matched,,,380,242,380.0,242.0,strict_valid,,1,0,1,0,1,1,0
+2024,9,3,30.5413 104.0799,30.5413000 104.0799000,P0041,0.0,matched,,,330,323,330.0,323.0,strict_valid,,1,0,1,0,1,1,0
+2024,9,4,30.5413 104.0799,30.5413000 104.0799000,P0041,0.0,matched,,,404,395,404.0,395.0,strict_valid,,1,0,1,0,1,1,0
+2024,10,1,30.6003 103.8987,30.6003000 103.8987000,P0088,0.0,matched,,,557,560,557.0,560.0,out_of_range,ex_above_method_range,0,0,0,0,1,1,0
+2024,10,2,30.6003 103.8987,30.6003000 103.8987000,P0088,0.0,matched,,,557,560,557.0,560.0,out_of_range,ex_above_method_range,0,0,0,0,1,1,0
+2024,10,3,30.6003 103.8987,30.6003000 103.8987000,P0088,0.0,matched,,,589,600,589.0,600.0,out_of_range,ex_above_method_range,0,0,0,0,1,1,0
+2024,11,1,30.5254 104.0378,30.5254000 104.0378000,P0028,0.0,matched,,,413,401,413.0,401.0,strict_valid,,1,0,1,0,1,1,0
+2024,11,2,30.5254 104.0378,30.5254000 104.0378000,P0028,0.0,matched,,,413,401,413.0,401.0,strict_valid,,1,0,1,0,1,1,0
+2024,11,3,30.5254 104.0378,30.5254000 104.0378000,P0028,0.0,matched,,,600,593,600.0,593.0,out_of_range,ex_above_method_range,1,0,0,0,1,1,0
+2024,11,4,30.5254 104.0378,30.5254000 104.0378000,P0028,0.0,matched,,,666,659,666.0,659.0,out_of_range,ex_above_method_range,1,0,0,0,1,1,0
+2024,12,1,30.7625 103.9056,30.7625000 103.9056000,P0215,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,258,251,258.0,251.0,strict_valid,,1,0,1,0,1,1,1
+2024,12,2,30.7625 103.9056,30.7625000 103.9056000,P0215,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,290,284,290.0,284.0,strict_valid,,1,0,1,0,1,1,1
+2024,13,1,30.8031 103.8032,30.8031000 103.8032000,P0237,0.0,matched,,,445,242,445.0,242.0,strict_valid,,1,0,1,0,1,1,0
+2024,13,2,30.8031 103.8032,30.8031000 103.8032000,P0237,0.0,matched,,,445,242,445.0,242.0,strict_valid,,1,0,1,0,1,1,0
+2024,13,3,30.8031 103.8032,30.8031000 103.8032000,P0237,0.0,matched,,,331,323,331.0,323.0,strict_valid,,1,0,1,0,1,1,0
+2024,13,4,30.8031 103.8032,30.8031000 103.8032000,P0237,0.0,matched,,,362,356,362.0,356.0,strict_valid,,1,0,1,0,1,1,0
+2024,14,1,30.7891 183.8985,,,,unparsed,,,362,356,362.0,356.0,strict_valid,,1,0,1,0,1,1,0
+2024,14,2,30.7891 183.8985,,,,unparsed,,,362,356,362.0,356.0,strict_valid,,1,0,1,0,1,1,0
+2024,15,1,30.7428 103.9200,30.7428000 103.9200000,P0206,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,258,251,258.0,251.0,strict_valid,,1,0,1,0,1,1,1
+2024,15,2,30.7428 103.9200,30.7428000 103.9200000,P0206,0.0,matched,,,420,425,420.0,425.0,strict_valid,,0,1,1,0,1,1,0
+2024,15,3,30.7428 103.9200,30.7428000 103.9200000,P0206,0.0,matched,,,500,494,500.0,494.0,near_boundary,ex_above_method_range,1,0,0,1,1,1,0
+2024,16,1,30.7336 103.7925,30.7336000 103.7925000,P0202,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,267,257,267.0,257.0,strict_valid,,1,0,1,0,1,1,1
+2024,16,2,30.7336 103.7925,30.7336000 103.7925000,P0202,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,299,290,299.0,290.0,strict_valid,,1,0,1,0,1,1,1
+2024,16,3,30.7336 103.7925,30.7336000 103.7925000,P0202,0.0,matched,,,331,323,331.0,323.0,strict_valid,,1,0,1,0,1,1,0
+2024,17,1,30.7879 103.9378,30.7879000 103.9378000,P0227,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,258,251,258.0,251.0,strict_valid,,1,0,1,0,1,1,1
+2024,17,2,30.7879 103.9378,30.7879000 103.9378000,P0227,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,299,290,299.0,290.0,strict_valid,,1,0,1,0,1,1,1
+2024,17,3,30.7879 103.9378,30.7879000 103.9378000,P0227,0.0,matched,,,331,323,331.0,323.0,strict_valid,,1,0,1,0,1,1,0
+2024,18,1,30.7048 103.8201,30.7048000 103.8201000,P0173,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,258,251,258.0,251.0,strict_valid,,1,0,1,0,1,1,1
+2024,18,2,30.7048 103.8201,30.7048000 103.8201000,P0173,0.0,matched,,,331,323,331.0,323.0,strict_valid,,1,0,1,0,1,1,0
+2024,19,1,30.7167 103.8387,30.7167000 103.8387000,P0185,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,258,251,258.0,251.0,strict_valid,,1,0,1,0,1,1,1
+2024,19,2,30.7167 103.8387,30.7167000 103.8387000,P0185,0.0,matched,,,331,323,331.0,323.0,strict_valid,,1,0,1,0,1,1,0
+2024,19,3,30.7167 103.8387,30.7167000 103.8387000,P0185,0.0,matched,,,436,428,436.0,428.0,strict_valid,,1,0,1,0,1,1,0
+2024,20,1,30.7911 103.8593,30.7911000 103.8593000,P0235,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,299,290,299.0,290.0,strict_valid,,1,0,1,0,1,1,1
+2024,20,2,30.7911 103.8593,30.7911000 103.8593000,P0235,0.0,matched,,,400,395,400.0,395.0,strict_valid,,1,0,1,0,1,1,0
+2024,20,3,30.7911 103.8593,30.7911000 103.8593000,P0235,0.0,matched,,,630,629,630.0,629.0,out_of_range,ex_above_method_range,1,0,0,0,1,1,0
+2024,21,1,30.7887 103.9579,30.7887000 103.9579000,P0229,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,258,251,258.0,251.0,strict_valid,,1,0,1,0,1,1,1
+2024,21,2,30.7887 103.9579,30.7887000 103.9579000,P0229,0.0,matched,,,372,362,372.0,362.0,strict_valid,,1,0,1,0,1,1,0
+2024,22,1,30.6479 103.8552,30.6479000 103.8552000,P0124,0.0,matched,,,362,356,362.0,356.0,strict_valid,,1,0,1,0,1,1,0
+2024,22,2,30.6479 103.8552,30.6479000 103.8552000,P0124,0.0,matched,,,567,560,567.0,560.0,out_of_range,ex_above_method_range,1,0,0,0,1,1,0
+2024,23,1,30.5300 104.0960,30.5300000 104.0960000,P0030,0.0,matched,,,418,248,418.0,248.0,strict_valid,,1,0,1,0,1,1,0
+2024,23,2,30.5300 104.0960,30.5300000 104.0960000,P0030,0.0,matched,,,413,329,413.0,329.0,strict_valid,,1,0,1,0,1,1,0
+2024,23,3,30.5300 104.0960,30.5300000 104.0960000,P0030,0.0,matched,,,353,350,353.0,350.0,strict_valid,,1,0,1,0,1,1,0
+2024,23,4,30.5300 104.0960,30.5300000 104.0960000,P0030,0.0,matched,,,425,430,425.0,430.0,strict_valid,,0,1,1,0,1,1,0
+2024,23,5,30.5300 104.0960,30.5300000 104.0960000,P0030,0.0,matched,,,567,560,567.0,560.0,out_of_range,ex_above_method_range,1,0,0,0,1,1,0
+2024,24,1,30.7015 103.8204,30.7015000 103.8204000,P0171,0.0,matched,,,404,395,404.0,395.0,strict_valid,,1,0,1,0,1,1,0
+2024,24,2,30.7015 103.8204,30.7015000 103.8204000,P0171,0.0,matched,,,675,665,675.0,665.0,out_of_range,ex_above_method_range,1,0,0,0,1,1,0
+2024,24,3,30.7015 103.8204,30.7015000 103.8204000,P0171,0.0,matched,,,699,692,699.0,692.0,out_of_range,ex_above_method_range,1,0,0,0,1,1,0
+2024,24,4,30.7015 103.8204,30.7015000 103.8204000,P0171,0.0,matched,,,732,725,732.0,725.0,out_of_range,ex_above_method_range,1,0,0,0,1,1,0
+2024,25,1,30.7602 103.8769,30.7602000 103.8769000,P0214,0.0,matched,,,395,389,395.0,389.0,strict_valid,,1,0,1,0,1,1,0
+2024,25,2,30.7602 103.8769,30.7602000 103.8769000,P0214,0.0,matched,,,436,4228,436.0,4228.0,out_of_range,em_above_method_range;extreme_numeric_artifact,0,0,0,0,1,1,0
+2024,25,3,30.7602 103.8769,30.7602000 103.8769000,P0214,0.0,matched,,,633,626,633.0,626.0,out_of_range,ex_above_method_range,1,0,0,0,1,1,0
+2024,25,4,30.7602 103.8769,30.7602000 103.8769000,P0214,0.0,matched,,,766,758,766.0,758.0,out_of_range,ex_above_method_range,1,0,0,0,1,1,0
+2024,26,1,30.5670 104.1135,30.5670000 104.1135000,P0056,0.0,matched,,,432,245,432.0,245.0,strict_valid,,1,0,1,0,1,1,0
+2024,26,2,30.5670 104.1135,30.5670000 104.1135000,P0056,0.0,matched,,,395,245,395.0,245.0,strict_valid,,1,0,1,0,1,1,0
+2024,27,1,30.7049 103.9431,30.7049000 103.9431000,P0176,0.0,matched,,,340,329,340.0,329.0,strict_valid,,1,0,1,0,1,1,0
+2024,27,2,30.7049 103.9431,30.7049000 103.9431000,P0176,0.0,matched,,,362,356,362.0,356.0,strict_valid,,1,0,1,0,1,1,0
+2024,27,3,30.7049 103.9431,30.7049000 103.9431000,P0176,0.0,matched,,,404,395,404.0,395.0,strict_valid,,1,0,1,0,1,1,0
+2024,27,4,30.7049 103.9431,30.7049000 103.9431000,P0176,0.0,matched,,,543,533,543.0,533.0,out_of_range,ex_above_method_range,1,0,0,0,1,1,0
+2024,27,5,30.7049 103.9431,30.7049000 103.9431000,P0176,0.0,matched,,,567,560,567.0,560.0,out_of_range,ex_above_method_range,1,0,0,0,1,1,0
+2024,28,1,30.7438 103.9431,30.7438000 103.9431000,P0207,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,258,251,258.0,251.0,strict_valid,,1,0,1,0,1,1,1
+2024,28,2,30.7438 103.9431,30.7438000 103.9431000,P0207,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,284,284,284.0,284.0,strict_valid,,1,0,1,0,1,1,1
+2024,28,3,30.7438 103.9431,30.7438000 103.9431000,P0207,0.0,matched,,,395,389,395.0,389.0,strict_valid,,1,0,1,0,1,1,0
+2024,28,4,30.7438 103.9431,30.7438000 103.9431000,P0207,0.0,matched,,,600,593,600.0,593.0,out_of_range,ex_above_method_range,1,0,0,0,1,1,0
+2024,29,1,30.6014 104.0022,30.6014000 104.0022000,P0090,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,254,260,254.0,260.0,strict_valid,,0,1,1,0,1,1,1
+2024,29,2,30.6014 104.0022,30.6014000 104.0022000,P0090,0.0,matched,,,404,395,404.0,395.0,strict_valid,,1,0,1,0,1,1,0
+2024,30,1,30.6016 104.0785,30.6016000 104.0785000,P0092,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,258,251,258.0,251.0,strict_valid,,1,0,1,0,1,1,1
+2024,30,2,30.6016 104.0785,30.6016000 104.0785000,P0092,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,284,284,284.0,284.0,strict_valid,,1,0,1,0,1,1,1
+2024,30,3,30.6016 104.0785,30.6016000 104.0785000,P0092,0.0,matched,,,328,323,328.0,323.0,strict_valid,,1,0,1,0,1,1,0
+2024,31,1,30.7537 103.8141,30.7537000 103.8141000,P0213,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,299,290,299.0,290.0,strict_valid,,1,0,1,0,1,1,1
+2024,31,2,30.7537 103.8141,30.7537000 103.8141000,P0213,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,323,323,323.0,323.0,strict_valid,,1,0,1,0,1,1,1
+2024,31,3,30.7537 103.8141,30.7537000 103.8141000,P0213,0.0,matched,,,362,356,362.0,356.0,strict_valid,,1,0,1,0,1,1,0
+2024,32,1,30.8032 103.8160,30.8032000 103.8160000,P0239,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,299,290,299.0,290.0,strict_valid,,1,0,1,0,1,1,1
+2024,32,2,30.8032 103.8160,30.8032000 103.8160000,P0239,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,323,323,323.0,323.0,strict_valid,,1,0,1,0,1,1,1
+2024,32,3,30.8032 103.8160,30.8032000 103.8160000,P0239,0.0,matched,,,609,599,609.0,599.0,out_of_range,ex_above_method_range,1,0,0,0,1,1,0
+2024,33,1,30.7086 103.8440,30.7086000 103.8440000,P0180,0.0,matched,,,445,242,445.0,242.0,strict_valid,,1,0,1,0,1,1,0
+2024,33,2,30.7086 103.8440,30.7086000 103.8440000,P0180,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,323,323,323.0,323.0,strict_valid,,1,0,1,0,1,1,1
+2024,33,3,30.7086 103.8440,30.7086000 103.8440000,P0180,0.0,matched,,,395,389,395.0,389.0,strict_valid,,1,0,1,0,1,1,0
+2024,33,4,30.7086 103.8440,30.7086000 103.8440000,P0180,0.0,matched,,,459,455,459.0,455.0,near_boundary,ex_above_method_range,1,0,0,1,1,1,0
+2024,34,1,30.7510 103.9176,30.7510000 103.9176000,P0211,0.0,matched,,,381,248,381.0,248.0,strict_valid,,1,0,1,0,1,1,0
+2024,34,2,30.7510 103.9176,30.7510000 103.9176000,P0211,0.0,matched,,,506,245,506.0,245.0,out_of_range,ex_above_method_range,1,0,0,0,1,1,0
+2024,34,3,30.7510 103.9176,30.7510000 103.9176000,P0211,0.0,matched,,,258,251,258.0,251.0,strict_valid,,1,0,1,0,1,1,0
+2024,34,4,30.7510 103.9176,30.7510000 103.9176000,P0211,0.0,matched,,,404,395,404.0,395.0,strict_valid,,1,0,1,0,1,1,0
+2024,35,1,30.6607 104.0249,30.6607000 104.0249000,P0138,0.0,matched,,,331,323,331.0,323.0,strict_valid,,1,0,1,0,1,1,0
+2024,35,2,30.6607 104.0249,30.6607000 104.0249000,P0138,0.0,matched,,,395,389,395.0,389.0,strict_valid,,1,0,1,0,1,1,0
+2024,35,3,30.6607 104.0249,30.6607000 104.0249000,P0138,0.0,matched,,,459,455,459.0,455.0,near_boundary,ex_above_method_range,1,0,0,1,1,1,0
+2024,36,1,30.6628 104.0426,30.6628000 104.0426000,P0142,0.0,matched,,,331,323,331.0,323.0,strict_valid,,1,0,1,0,1,1,0
+2024,36,2,30.6628 104.0426,30.6628000 104.0426000,P0142,0.0,matched,,,576,566,576.0,566.0,out_of_range,ex_above_method_range,1,0,0,0,1,1,0
+2024,37,1,30.6547 104.0208,30.6547000 104.0208000,P0129,0.0,matched,,,445,242,445.0,242.0,strict_valid,,1,0,1,0,1,1,0
+2024,37,2,30.6547 104.0208,30.6547000 104.0208000,P0129,0.0,matched,,,395,389,395.0,389.0,strict_valid,,1,0,1,0,1,1,0
+2024,37,3,30.6547 104.0208,30.6547000 104.0208000,P0129,0.0,matched,,,642,632,642.0,632.0,out_of_range,ex_above_method_range,1,0,0,0,1,1,0
+2024,38,1,30.7280 103.8579,30.7280000 103.8579000,P0196,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,258,251,258.0,251.0,strict_valid,,1,0,1,0,1,1,1
+2024,38,2,30.7280 103.8579,30.7280000 103.8579000,P0196,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,323,323,323.0,323.0,strict_valid,,1,0,1,0,1,1,1
+2024,38,3,30.7280 103.8579,30.7280000 103.8579000,P0196,0.0,matched,,,501,494,501.0,494.0,out_of_range,ex_above_method_range,1,0,0,0,1,1,0
+2024,39,1,30.6473 104.0812,30.6473000 104.0812000,P0120,0.0,matched,,,455,248,455.0,248.0,near_boundary,ex_above_method_range,1,0,0,1,1,1,0
+2024,39,2,30.6473 104.0812,30.6473000 104.0812000,P0120,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,257,257,257.0,257.0,strict_valid,,1,0,1,0,1,1,1
+2024,39,3,30.6473 104.0812,30.6473000 104.0812000,P0120,0.0,matched,,,331,323,331.0,323.0,strict_valid,,1,0,1,0,1,1,0
+2024,40,1,30.5705 104.1547,30.5705000 104.1547000,P0068,0.0,matched,,,390,302,390.0,302.0,strict_valid,,1,0,1,0,1,1,0
+2024,40,2,30.5705 104.1547,30.5705000 104.1547000,P0068,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,263,263,263.0,263.0,strict_valid,,1,0,1,0,1,1,1
+2024,40,3,30.5705 104.1547,30.5705000 104.1547000,P0068,0.0,matched,,,404,395,404.0,395.0,strict_valid,,1,0,1,0,1,1,0
+2024,41,1,30.7896 103.9365,30.7896000 103.9365000,P0234,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,299,290,299.0,290.0,strict_valid,,1,0,1,0,1,1,1
+2024,41,2,30.7896 103.9365,30.7896000 103.9365000,P0234,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,323,323,323.0,323.0,strict_valid,,1,0,1,0,1,1,1
+2024,41,3,30.7896 103.9365,30.7896000 103.9365000,P0234,0.0,matched,,,362,356,362.0,356.0,strict_valid,,1,0,1,0,1,1,0
+2024,42,1,30.6450 104.0810,30.6450000 104.0810000,P0115,0.0,matched,,,331,330,331.0,330.0,strict_valid,,1,0,1,0,1,1,0
+2024,42,2,30.6450 104.0810,30.6450000 104.0810000,P0115,0.0,matched,,,543,533,543.0,533.0,out_of_range,ex_above_method_range,1,0,0,0,1,1,0
+2024,42,3,30.6450 104.0810,30.6450000 104.0810000,P0115,0.0,matched,,,595,600,595.0,600.0,out_of_range,ex_above_method_range,0,0,0,0,1,1,0
+2024,43,1,30.7249 103.8203,30.7249000 103.8203000,P0194,0.0,matched,,,404,395,404.0,395.0,strict_valid,,1,0,1,0,1,1,0
+2024,43,2,30.7249 103.8203,30.7249000 103.8203000,P0194,0.0,matched,,,6099,600,6099.0,600.0,out_of_range,ex_above_method_range;extreme_numeric_artifact,1,0,0,0,1,1,0
+2024,44,1,30.7638 103.9288,30.7638000 103.9288000,P0218,0.0,matched,,,432,245,432.0,245.0,strict_valid,,1,0,1,0,1,1,0
+2024,44,2,30.7638 103.9288,30.7638000 103.9288000,P0218,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,260,260,260.0,260.0,strict_valid,,1,0,1,0,1,1,1
+2024,44,3,30.7638 103.9288,30.7638000 103.9288000,P0218,0.0,matched,,,362,365,362.0,365.0,strict_valid,,0,1,1,0,1,1,0
+2024,45,1,30.7709 103.8821,30.7709000 103.8821000,P0222,0.0,matched,,,395,389,395.0,389.0,strict_valid,,1,0,1,0,1,1,0
+2024,45,2,30.7709 103.8821,30.7709000 103.8821000,P0222,0.0,matched,,,609,599,609.0,599.0,out_of_range,ex_above_method_range,1,0,0,0,1,1,0
+2024,46,1,30.6047 104.0818,30.6047000 104.0818000,P0093,0.0,matched,,,232,245,232.0,245.0,strict_valid,,0,1,1,0,1,1,0
+2024,46,2,30.6047 104.0818,30.6047000 104.0818000,P0093,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,290,290,290.0,290.0,strict_valid,,1,0,1,0,1,1,1
+2024,47,1,24,,,,unparsed,,,328,330,328.0,330.0,strict_valid,,0,1,1,0,1,1,0
+2024,47,2,24,,,,unparsed,,,267,257,267.0,257.0,strict_valid,,1,0,1,0,1,1,0
+2024,47,3,24,,,,unparsed,Region4-Soluble microbial by-product-like,microbial_like,766,760,766.0,760.0,out_of_range,ex_above_method_range,1,0,0,0,1,1,1
+2024,48,1,30.5588 104.0678,30.5588000 104.0678000,P0049,0.0,matched,,,418,248,418.0,248.0,strict_valid,,1,0,1,0,1,1,0
+2024,48,2,30.5588 104.0678,30.5588000 104.0678000,P0049,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,257,257,257.0,257.0,strict_valid,,1,0,1,0,1,1,1
+2024,48,3,30.5588 104.0678,30.5588000 104.0678000,P0049,0.0,matched,,,285,293,285.0,293.0,strict_valid,,0,1,1,0,1,1,0
+2024,49,1,30.6587 103.9838,30.6587000 103.9838000,P0135,0.0,matched,,,381,248,381.0,248.0,strict_valid,,1,0,1,0,1,1,0
+2024,49,2,30.6587 103.9838,30.6587000 103.9838000,P0135,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,257,257,257.0,257.0,strict_valid,,1,0,1,0,1,1,1
+2024,49,3,30.6587 103.9838,30.6587000 103.9838000,P0135,0.0,matched,,,331,323,331.0,323.0,strict_valid,,1,0,1,0,1,1,0
+2024,50,1,30.6794 104.0752,30.6794000 104.0752000,P0162,0.0,matched,,,362,356,362.0,356.0,strict_valid,,1,0,1,0,1,1,0
+2024,50,2,30.6794 104.0752,30.6794000 104.0752000,P0162,0.0,matched,,,436,428,436.0,428.0,strict_valid,,1,0,1,0,1,1,0
+2024,50,3,30.6794 104.0752,30.6794000 104.0752000,P0162,0.0,matched,,,511,500,511.0,500.0,out_of_range,ex_above_method_range,1,0,0,0,1,1,0
+2024,51,1,30.5887 104.0089,30.5887000 104.0089000,P0079,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,290,284,290.0,284.0,strict_valid,,1,0,1,0,1,1,1
+2024,51,2,30.5887 104.0089,30.5887000 104.0089000,P0079,0.0,matched,,,395,389,395.0,389.0,strict_valid,,1,0,1,0,1,1,0
+2024,51,3,30.5887 104.0089,30.5887000 104.0089000,P0079,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,427,422,427.0,422.0,strict_valid,,1,0,1,0,1,1,1
+2024,51,4,30.5887 104.0089,30.5887000 104.0089000,P0079,0.0,matched,,,694,701,694.0,701.0,out_of_range,ex_above_method_range,0,0,0,0,1,1,0
+2024,52,1,30.2352 103.9255,30.2352000 103.9255000,P0009,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,258,251,258.0,251.0,strict_valid,,1,0,1,0,1,1,1
+2024,52,2,30.2352 103.9255,30.2352000 103.9255000,P0009,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,278,287,278.0,287.0,strict_valid,,0,1,1,0,1,1,1
+2024,52,3,30.2352 103.9255,30.2352000 103.9255000,P0009,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,317,326,317.0,326.0,strict_valid,,0,1,1,0,1,1,1
+2024,53,1,30.6645 103.9828,30.6645000 103.9828000,P0145,0.0,matched,,,418,248,418.0,248.0,strict_valid,,1,0,1,0,1,1,0
+2024,53,2,30.6645 103.9828,30.6645000 103.9828000,P0145,0.0,matched,,,445,242,445.0,242.0,strict_valid,,1,0,1,0,1,1,0
+2024,53,3,30.6645 103.9828,30.6645000 103.9828000,P0145,0.0,matched,,,299,290,299.0,290.0,strict_valid,,1,0,1,0,1,1,0
+2024,53,4,30.6645 103.9828,30.6645000 103.9828000,P0145,0.0,matched,,,732,725,732.0,725.0,out_of_range,ex_above_method_range,1,0,0,0,1,1,0
+2024,54,1,30.6678 103.9201,30.6678000 103.9201000,P0149,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,299,290,299.0,290.0,strict_valid,,1,0,1,0,1,1,1
+2024,54,2,30.6678 103.9201,30.6678000 103.9201000,P0149,0.0,matched,,,436,428,436.0,428.0,strict_valid,,1,0,1,0,1,1,0
+2024,54,3,30.6678 103.9201,30.6678000 103.9201000,P0149,0.0,matched,,,600,593,600.0,593.0,out_of_range,ex_above_method_range,1,0,0,0,1,1,0
+2024,55,1,30.3534 104.0486,30.3534000 104.0486000,P0016,0.0,matched,,,567,560,567.0,560.0,out_of_range,ex_above_method_range,1,0,0,0,1,1,0
+2024,55,2,30.3534 104.0486,30.3534000 104.0486000,P0016,0.0,matched,,,600,593,600.0,593.0,out_of_range,ex_above_method_range,1,0,0,0,1,1,0
+2024,56,1,3,,,,unparsed,,,372,362,372.0,362.0,strict_valid,,1,0,1,0,1,1,0
+2024,56,2,3,,,,unparsed,,,586,596,586.0,596.0,out_of_range,ex_above_method_range,0,0,0,0,1,1,0
+2024,57,1,30.6480 103.8553,30.6480000 103.8553000,P0125,0.0,matched,,,395,389,395.0,389.0,strict_valid,,1,0,1,0,1,1,0
+2024,57,2,30.6480 103.8553,30.6480000 103.8553000,P0125,0.0,matched,,,633,626,633.0,626.0,out_of_range,ex_above_method_range,1,0,0,0,1,1,0
+2024,58,1,30.647 103.958,30.6470000 103.9580000,P0119,0.0,matched,,,455,248,455.0,248.0,near_boundary,ex_above_method_range,1,0,0,1,1,1,0
+2024,58,2,30.647 103.958,30.6470000 103.9580000,P0119,0.0,matched,,,395,245,395.0,245.0,strict_valid,,1,0,1,0,1,1,0
+2024,58,3,30.647 103.958,30.6470000 103.9580000,P0119,0.0,matched,,,501,494,501.0,494.0,out_of_range,ex_above_method_range,1,0,0,0,1,1,0
+2024,59,1,30.5667 104.1112,30.5667000 104.1112000,P0051,0.0,matched,,,381,248,381.0,248.0,strict_valid,,1,0,1,0,1,1,0
+2024,59,2,30.5667 104.1112,30.5667000 104.1112000,P0051,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,251,251,251.0,251.0,strict_valid,,1,0,1,0,1,1,1
+2024,59,3,30.5667 104.1112,30.5667000 104.1112000,P0051,0.0,matched,,,395,389,395.0,389.0,strict_valid,,1,0,1,0,1,1,0
+2024,60,1,30.3370 104.9930,30.3370000 104.9930000,P0013,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,308,296,308.0,296.0,strict_valid,,1,0,1,0,1,1,1
+2024,60,2,30.3370 104.9930,30.3370000 104.9930000,P0013,0.0,matched,,,404,395,404.0,395.0,strict_valid,,1,0,1,0,1,1,0
+2024,60,3,30.3370 104.9930,30.3370000 104.9930000,P0013,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,331,323,331.0,323.0,strict_valid,,1,0,1,0,1,1,1
+2024,61,1,30.5401 104.0511,30.5401000 104.0511000,P0032,0.0,matched,,,432,245,432.0,245.0,strict_valid,,1,0,1,0,1,1,0
+2024,61,2,30.5401 104.0511,30.5401000 104.0511000,P0032,0.0,matched,,,381,248,381.0,248.0,strict_valid,,1,0,1,0,1,1,0
+2024,61,3,30.5401 104.0511,30.5401000 104.0511000,P0032,0.0,matched,,,281,254,281.0,254.0,strict_valid,,1,0,1,0,1,1,0
+2024,61,4,30.5401 104.0511,30.5401000 104.0511000,P0032,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,299,290,299.0,290.0,strict_valid,,1,0,1,0,1,1,1
+2024,62,1,30.5613 104.0644,30.5613000 104.0644000,P0050,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,258,251,258.0,251.0,strict_valid,,1,0,1,0,1,1,1
+2024,62,2,30.5613 104.0644,30.5613000 104.0644000,P0050,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,284,284,284.0,284.0,strict_valid,,1,0,1,0,1,1,1
+2024,62,3,30.5613 104.0644,30.5613000 104.0644000,P0050,0.0,matched,,,362,356,362.0,356.0,strict_valid,,1,0,1,0,1,1,0
+2024,63,1,30.5431 103.9935,30.5431000 103.9935000,P0043,0.0,matched,,,455,248,455.0,248.0,near_boundary,ex_above_method_range,1,0,0,1,1,1,0
+2024,63,2,30.5431 103.9935,30.5431000 103.9935000,P0043,0.0,matched,,,408,242,408.0,242.0,strict_valid,,1,0,1,0,1,1,0
+2024,63,3,30.5431 103.9935,30.5431000 103.9935000,P0043,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,408,314,408.0,314.0,strict_valid,,1,0,1,0,1,1,1
+2024,63,4,30.5431 103.9935,30.5431000 103.9935000,P0043,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,317,326,317.0,326.0,strict_valid,,0,1,1,0,1,1,1
+2024,64,1,30.3700 103.9690,30.3700000 103.9690000,P0019,0.0,matched,,,469,245,469.0,245.0,near_boundary,ex_above_method_range,1,0,0,1,1,1,0
+2024,64,2,30.3700 103.9690,30.3700000 103.9690000,P0019,0.0,matched,,,408,242,408.0,242.0,strict_valid,,1,0,1,0,1,1,0
+2024,64,3,30.3700 103.9690,30.3700000 103.9690000,P0019,0.0,matched,,,258,251,258.0,251.0,strict_valid,,1,0,1,0,1,1,0
+2024,64,4,30.3700 103.9690,30.3700000 103.9690000,P0019,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,299,290,299.0,290.0,strict_valid,,1,0,1,0,1,1,1
+2024,65,1,30.5884 104.0037,30.5884000 104.0037000,P0077,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,254,260,254.0,260.0,strict_valid,,0,1,1,0,1,1,1
+2024,65,2,30.5884 104.0037,30.5884000 104.0037000,P0077,0.0,matched,Region5-Humic acid-like,humic_like,292,692,292.0,692.0,strict_valid,,0,1,1,0,1,1,1
+2024,65,3,30.5884 104.0037,30.5884000 104.0037000,P0077,0.0,matched,,,732,725,732.0,725.0,out_of_range,ex_above_method_range,1,0,0,0,1,1,0
+2024,66,1,30.7167 104.0694,30.7167000 104.0694000,P0186,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,299,290,299.0,290.0,strict_valid,,1,0,1,0,1,1,1
+2024,66,2,30.7167 104.0694,30.7167000 104.0694000,P0186,0.0,matched,,,404,395,404.0,395.0,strict_valid,,1,0,1,0,1,1,0
+2024,66,3,30.7167 104.0694,30.7167000 104.0694000,P0186,0.0,matched,,,609,599,609.0,599.0,out_of_range,ex_above_method_range,1,0,0,0,1,1,0
+2024,67,1,30.7220 104.1303,30.7220000 104.1303000,P0192,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,285,293,285.0,293.0,strict_valid,,0,1,1,0,1,1,1
+2024,67,2,30.7220 104.1303,30.7220000 104.1303000,P0192,0.0,matched,,,567,560,567.0,560.0,out_of_range,ex_above_method_range,1,0,0,0,1,1,0
+2024,68,1,30.7123 104.1475,30.7123000 104.1475000,P0182,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,258,251,258.0,251.0,strict_valid,,1,0,1,0,1,1,1
+2024,68,2,30.7123 104.1475,30.7123000 104.1475000,P0182,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,284,284,284.0,284.0,strict_valid,,1,0,1,0,1,1,1
+2024,69,1,30.6195 104.1067,30.6195000 104.1067000,P0097,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,267,257,267.0,257.0,strict_valid,,1,0,1,0,1,1,1
+2024,69,2,30.6195 104.1067,30.6195000 104.1067000,P0097,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,290,290,290.0,290.0,strict_valid,,1,0,1,0,1,1,1
+2024,69,3,30.6195 104.1067,30.6195000 104.1067000,P0097,0.0,matched,,,331,323,331.0,323.0,strict_valid,,1,0,1,0,1,1,0
+2024,70,1,30.7186 104.0486,30.7186000 104.0486000,P0189,0.0,matched,,,469,245,469.0,245.0,near_boundary,ex_above_method_range,1,0,0,1,1,1,0
+2024,70,2,30.7186 104.0486,30.7186000 104.0486000,P0189,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,284,284,284.0,284.0,strict_valid,,1,0,1,0,1,1,1
+2024,70,3,30.7186 104.0486,30.7186000 104.0486000,P0189,0.0,matched,,,534,527,534.0,527.0,out_of_range,ex_above_method_range,1,0,0,0,1,1,0
+2024,71,1,30.6315 104.1135,30.6315000 104.1135000,P0107,0.0,matched,,,372,242,372.0,242.0,strict_valid,,1,0,1,0,1,1,0
+2024,71,2,30.6315 104.1135,30.6315000 104.1135000,P0107,0.0,matched,,,408,242,408.0,242.0,strict_valid,,1,0,1,0,1,1,0
+2024,71,3,30.6315 104.1135,30.6315000 104.1135000,P0107,0.0,matched,,,399,308,399.0,308.0,strict_valid,,1,0,1,0,1,1,0
+2024,72,1,30.7457 104.0621,30.7457000 104.0621000,P0208,0.0,matched,,,362,356,362.0,356.0,strict_valid,,1,0,1,0,1,1,0
+2024,72,2,30.7457 104.0621,30.7457000 104.0621000,P0208,0.0,matched,,,501,494,501.0,494.0,out_of_range,ex_above_method_range,1,0,0,0,1,1,0
+2024,73,1,30.6518 103.9681,30.6518000 103.9681000,P0128,0.0,matched,,,408,242,408.0,242.0,strict_valid,,1,0,1,0,1,1,0
+2024,73,2,30.6518 103.9681,30.6518000 103.9681000,P0128,0.0,matched,,,413,329,413.0,329.0,strict_valid,,1,0,1,0,1,1,0
+2024,73,3,30.6518 103.9681,30.6518000 103.9681000,P0128,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,331,323,331.0,323.0,strict_valid,,1,0,1,0,1,1,1
+2024,73,4,30.6518 103.9681,30.6518000 103.9681000,P0128,0.0,matched,,,362,356,362.0,356.0,strict_valid,,1,0,1,0,1,1,0
+2024,74,1,30.5584 104.0486,30.5584000 104.0486000,P0045,0.0,matched,,,408,242,408.0,242.0,strict_valid,,1,0,1,0,1,1,0
+2024,74,2,30.5584 104.0486,30.5584000 104.0486000,P0045,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,314,314,314.0,314.0,strict_valid,,1,0,1,0,1,1,1
+2024,74,3,30.5584 104.0486,30.5584000 104.0486000,P0045,0.0,matched,,,408,314,408.0,314.0,strict_valid,,1,0,1,0,1,1,0
+2024,74,4,30.5584 104.0486,30.5584000 104.0486000,P0045,0.0,matched,,,285,293,285.0,293.0,strict_valid,,0,1,1,0,1,1,0
+2024,75,1,30.7267 104.1296,30.7267000 104.1296000,P0195,0.0,matched,,,497,503,497.0,503.0,near_boundary,ex_above_method_range,0,0,0,1,1,1,0
+2024,75,2,30.7267 104.1296,30.7267000 104.1296000,P0195,0.0,matched,,,539,536,539.0,536.0,out_of_range,ex_above_method_range,1,0,0,0,1,1,0
+2024,75,3,30.7267 104.1296,30.7267000 104.1296000,P0195,0.0,matched,,,567,560,567.0,560.0,out_of_range,ex_above_method_range,1,0,0,0,1,1,0
+2024,75,4,30.7267 104.1296,30.7267000 104.1296000,P0195,0.0,matched,,,600,593,600.0,593.0,out_of_range,ex_above_method_range,1,0,0,0,1,1,0
+2024,76,1,30.6712 104.1290,30.6712000 104.1290000,P0154,0.0,matched,,,372,242,372.0,242.0,strict_valid,,1,0,1,0,1,1,0
+2024,76,2,30.6712 104.1290,30.6712000 104.1290000,P0154,0.0,matched,,,432,245,432.0,245.0,strict_valid,,1,0,1,0,1,1,0
+2024,76,3,30.6712 104.1290,30.6712000 104.1290000,P0154,0.0,matched,,,408,314,408.0,314.0,strict_valid,,1,0,1,0,1,1,0
+2024,77,1,30.6323 103.967,30.6323000 103.9670000,P0111,0.0,matched,,,381,245,381.0,245.0,strict_valid,,1,0,1,0,1,1,0
+2024,77,2,30.6323 103.967,30.6323000 103.9670000,P0111,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,251,251,251.0,251.0,strict_valid,,1,0,1,0,1,1,1
+2024,77,3,30.6323 103.967,30.6323000 103.9670000,P0111,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,353,350,353.0,350.0,strict_valid,,1,0,1,0,1,1,1
+2024,78,1,30.6319 104.0387,30.6319000 104.0387000,P0110,0.0,matched,,,445,242,445.0,242.0,strict_valid,,1,0,1,0,1,1,0
+2024,78,2,30.6319 104.0387,30.6319000 104.0387000,P0110,0.0,matched,,,408,242,408.0,242.0,strict_valid,,1,0,1,0,1,1,0
+2024,78,3,30.6319 104.0387,30.6319000 104.0387000,P0110,0.0,matched,,,290,284,290.0,284.0,strict_valid,,1,0,1,0,1,1,0
+2024,79,1,30.5409 104.0513,30.5409000 104.0513000,P0037,0.0,matched,,,459,239,459.0,239.0,near_boundary,ex_above_method_range,1,0,0,1,1,1,0
+2024,79,2,30.5409 104.0513,30.5409000 104.0513000,P0037,0.0,matched,,,385,239,385.0,239.0,strict_valid,,1,0,1,0,1,1,0
+2024,79,3,30.5409 104.0513,30.5409000 104.0513000,P0037,0.0,matched,,,381,392,381.0,392.0,strict_valid,,0,1,1,0,1,1,0
+2024,80,1,30.5752 104.1376,30.5752000 104.1376000,P0071,0.0,matched,,,408,242,408.0,242.0,strict_valid,,1,0,1,0,1,1,0
+2024,80,2,30.5752 104.1376,30.5752000 104.1376000,P0071,0.0,matched,,,511,500,511.0,500.0,out_of_range,ex_above_method_range,1,0,0,0,1,1,0
+2024,80,3,30.5752 104.1376,30.5752000 104.1376000,P0071,0.0,matched,,,525,521,525.0,521.0,out_of_range,ex_above_method_range,1,0,0,0,1,1,0
+2024,80,4,30.5752 104.1376,30.5752000 104.1376000,P0071,0.0,matched,,,642,632,642.0,632.0,out_of_range,ex_above_method_range,1,0,0,0,1,1,0
+2024,81,1,30.7829 103.8339,30.7829000 103.8339000,P0225,0.0,matched,,,609,599,609.0,599.0,out_of_range,ex_above_method_range,1,0,0,0,1,1,0
+2024,81,2,30.7829 103.8339,30.7829000 103.8339000,P0225,0.0,matched,,,404,395,404.0,395.0,strict_valid,,1,0,1,0,1,1,0
+2024,81,3,30.7829 103.8339,30.7829000 103.8339000,P0225,0.0,matched,,,362,356,362.0,356.0,strict_valid,,1,0,1,0,1,1,0
+2024,82,1,30.7000 104.0890,30.7000000 104.0890000,P0170,0.0,matched,,,395,245,395.0,245.0,strict_valid,,1,0,1,0,1,1,0
+2024,82,2,30.7000 104.0890,30.7000000 104.0890000,P0170,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,284,284,284.0,284.0,strict_valid,,1,0,1,0,1,1,1
+2024,82,3,30.7000 104.0890,30.7000000 104.0890000,P0170,0.0,matched,,,331,323,331.0,323.0,strict_valid,,1,0,1,0,1,1,0
+2024,83,1,30.6977 104.0892,30.6977000 104.0892000,P0169,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,276,287,276.0,287.0,strict_valid,,0,1,1,0,1,1,1
+2024,83,2,30.6977 104.0892,30.6977000 104.0892000,P0169,0.0,matched,,,469,461,469.0,461.0,near_boundary,ex_above_method_range,1,0,0,1,1,1,0
+2024,84,1,30.6788 103.9805,30.6788000 103.9805000,P0160,0.0,matched,,,529,536,529.0,536.0,out_of_range,ex_above_method_range,0,0,0,0,1,1,0
+2024,84,2,30.6788 103.9805,30.6788000 103.9805000,P0160,0.0,matched,,,699,692,699.0,692.0,out_of_range,ex_above_method_range,1,0,0,0,1,1,0
+2024,85,1,30.6285 103.9144,30.6285000 103.9144000,P0104,0.0,matched,,,418,248,418.0,248.0,strict_valid,,1,0,1,0,1,1,0
+2024,85,2,30.6285 103.9144,30.6285000 103.9144000,P0104,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,251,251,251.0,251.0,strict_valid,,1,0,1,0,1,1,1
+2024,85,3,30.6285 103.9144,30.6285000 103.9144000,P0104,0.0,matched,,,404,323,404.0,323.0,strict_valid,,1,0,1,0,1,1,0
+2024,86,1,30.9280 103.9650,30.9280000 103.9650000,P0248,0.0,matched,,,445,242,445.0,242.0,strict_valid,,1,0,1,0,1,1,0
+2024,86,2,30.9280 103.9650,30.9280000 103.9650000,P0248,0.0,matched,,,408,242,408.0,242.0,strict_valid,,1,0,1,0,1,1,0
+2024,86,3,30.9280 103.9650,30.9280000 103.9650000,P0248,0.0,matched,,,381,245,381.0,245.0,strict_valid,,1,0,1,0,1,1,0
+2024,86,4,30.9280 103.9650,30.9280000 103.9650000,P0248,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,290,284,290.0,284.0,strict_valid,,1,0,1,0,1,1,1
+2024,87,1,30.5675 103.8573,30.5675000 103.8573000,P0060,0.0,matched,,,404,240,404.0,240.0,strict_valid,,1,0,1,0,1,1,0
+2024,87,2,30.5675 103.8573,30.5675000 103.8573000,P0060,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,290,290,290.0,290.0,strict_valid,,1,0,1,0,1,1,1
+2024,87,3,30.5675 103.8573,30.5675000 103.8573000,P0060,0.0,matched,,,685,695,685.0,695.0,out_of_range,ex_above_method_range,0,0,0,0,1,1,0
+2024,88,1,30.1147 104.1561,30.1147000 104.1561000,P0005,0.0,matched,,,455,248,455.0,248.0,near_boundary,ex_above_method_range,1,0,0,1,1,1,0
+2024,88,2,30.1147 104.1561,30.1147000 104.1561000,P0005,0.0,matched,,,408,242,408.0,242.0,strict_valid,,1,0,1,0,1,1,0
+2024,88,3,30.1147 104.1561,30.1147000 104.1561000,P0005,0.0,matched,,,381,248,381.0,248.0,strict_valid,,1,0,1,0,1,1,0
+2024,88,4,30.1147 104.1561,30.1147000 104.1561000,P0005,0.0,matched,,,422,311,422.0,311.0,strict_valid,,1,0,1,0,1,1,0
+2024,88,5,30.1147 104.1561,30.1147000 104.1561000,P0005,0.0,matched,,,285,293,285.0,293.0,strict_valid,,0,1,1,0,1,1,0
+2024,89,1,30.6584 104.1263,30.6584000 104.1263000,P0133,0.0,matched,,,408,242,408.0,242.0,strict_valid,,1,0,1,0,1,1,0
+2024,89,2,30.6584 104.1263,30.6584000 104.1263000,P0133,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,314,314,314.0,314.0,strict_valid,,1,0,1,0,1,1,1
+2024,89,3,30.6584 104.1263,30.6584000 104.1263000,P0133,0.0,matched,,,362,356,362.0,356.0,strict_valid,,1,0,1,0,1,1,0
+2024,90,1,30.6930 104.9296,30.6930000 104.9296000,P0167,0.0,matched,,,441,251,441.0,251.0,strict_valid,,1,0,1,0,1,1,0
+2024,90,2,30.6930 104.9296,30.6930000 104.9296000,P0167,0.0,matched,,,436,428,436.0,428.0,strict_valid,,1,0,1,0,1,1,0
+2024,90,3,30.6930 104.9296,30.6930000 104.9296000,P0167,0.0,matched,,,459,455,459.0,455.0,near_boundary,ex_above_method_range,1,0,0,1,1,1,0
+2024,91,1,30.5688 104.0841,30.5688000 104.0841000,P0066,0.0,matched,,,418,248,418.0,248.0,strict_valid,,1,0,1,0,1,1,0
+2024,91,2,30.5688 104.0841,30.5688000 104.0841000,P0066,0.0,matched,Region4-Soluble microbial by-product-like,microbial_like,284,284,284.0,284.0,strict_valid,,1,0,1,0,1,1,1
+2024,91,3,30.5688 104.0841,30.5688000 104.0841000,P0066,0.0,matched,,,381,392,381.0,392.0,strict_valid,,0,1,1,0,1,1,0
