@@ -1,0 +1,155 @@
+SiteCode,SiteName,Latitude,Longitude,LatLongDatumSRSName,Elevation_m,VerticalDatum,LocalX,LocalY,LocalProjectionSRSName,PosAccuracy_m,State,County,Comments,SiteType
+DRSN-1,"Dead Run at Franklintown, Maryland",39.311222,-76.716639,NAD83,92.6,NAVD88,,,,,Maryland,Baltimore,The site is co-located with USGS stream gage 01589330 (DRKR).  The USGS Hydrologic Unit 02060003.  Watershed area draining to this location is 14.2 sq km as determined by Andew J. Miller at UMBC using GIS. ,Stream
+DRSN1,Dead Run stream synoptic station 1,39.311635,-76.717257,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is 50 m upstream of DRKR.,Stream
+DRSN2,Dead Run stream synoptic station 2,39.311952,-76.717593,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is 100 m upstream of DRKR.,Stream
+DRSN3,Dead Run stream synoptic station 3,39.312383,-76.71765,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is 150 m upstream of DRKR.,Stream
+DRSN4,Dead Run stream synoptic station 4,39.312723,-76.717944,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is 200 m upstream of DRKR.,Stream
+DRSN4A,Dead Run stream synoptic station 4A,39.312858,-76.718164,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is piped dry weather flow 225 m upstream of DRKR.,Stream
+DRSN5,Dead Run stream synoptic station 5,39.312853,-76.71846,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is 250 m upstream of DRKR.,Stream
+DRSN6,Dead Run stream synoptic station 6,39.312721,-76.718869,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is 300 m upstream of DRKR.,Stream
+DRSN7,Dead Run stream synoptic station 7,39.312712,-76.719373,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is 350 m upstream of DRKR.,Stream
+DRSN8,Dead Run stream synoptic station 8,39.312722,-76.719897,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is 400 m upstream of DRKR.,Stream
+DRSN9,Dead Run stream synoptic station 9,39.312543,-76.72028,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is 450 m upstream of DRKR.,Stream
+DRSN10,Dead Run stream synoptic station 10,39.312364,-76.720694,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is 500 m upstream of DRKR.,Stream
+DRSN11,Dead Run stream synoptic station 11,39.312186,-76.721068,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is 550 m upstream of DRKR.,Stream
+DRSN12,Dead Run stream synoptic station 12,39.312207,-76.721561,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is 600 m upstream of DRKR.,Stream
+DRSN12A,Dead Run stream synoptic station 12A,39.31225,-76.721572,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is a tributary outlet 625 m upstream of DRKR.,Stream
+DRSN13,Dead Run stream synoptic station 13,39.31249,-76.721999,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is 650 m upstream of DRKR.,Stream
+DRSN14,Dead Run stream synoptic station 14,39.312578,-76.72241,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is 700 m upstream of DRKR.,Stream
+DRSN15,Dead Run stream synoptic station 15,39.312267,-76.722805,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is 750 m upstream of DRKR.,Stream
+DRSN16,Dead Run stream synoptic station 16,39.312075,-76.723217,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is 800 m upstream of DRKR.,Stream
+DRSN16A,Dead Run stream synoptic station 16A,39.312025,-76.723286,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is a tributary outlet 810 m upstream of DRKR.,Stream
+DRSN17,Dead Run stream synoptic station 17,39.311921,-76.723598,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is 850 m upstream of DRKR.,Stream
+DRSN18,Dead Run stream synoptic station 18,39.312167,-76.724052,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is 900 m upstream of DRKR.,Stream
+DRSN19,Dead Run stream synoptic station 19,39.312464,-76.72444,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is 950 m upstream of DRKR.,Stream
+DRSN19A,Dead Run stream synoptic station 19A,39.312442,-76.724525,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is a tributary outlet 975 m upstream of DRKR.,Stream
+DRSN19B,Dead Run stream synoptic station 19B,39.312567,-76.724542,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is a tributary outlet 980 m upstream of DRKR.,Stream
+DRSN20,Dead Run stream synoptic station 20,39.312677,-76.72488,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is 1000 m upstream of DRKR.,Stream
+DRSN20A,Dead Run stream synoptic station 20A,39.312656,-76.725056,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is piped dry weather flow 1025 m upstream of DRKR.,Stream
+DRSN21,Dead Run stream synoptic station 21,39.312895,-76.725369,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is 1050 m upstream of DRKR.,Stream
+DRSN22,Dead Run stream synoptic station 22,39.313279,-76.725589,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is 1100 m upstream of DRKR.,Stream
+DRSN23,Dead Run stream synoptic station 23,39.313705,-76.725609,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is 1150 m upstream of DRKR.,Stream
+DRSN24,Dead Run stream synoptic station 24,39.314135,-76.725528,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is 1200 m upstream of DRKR.,Stream
+DRSN25,Dead Run stream synoptic station 25,39.314573,-76.725526,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is 1250 m upstream of DRKR.,Stream
+DRSN26,Dead Run stream synoptic station 26,39.314777,-76.726006,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is 1300 m upstream of DRKR.,Stream
+DRSN27,Dead Run stream synoptic station 27,39.314981,-76.726498,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is 1350 m upstream of DRKR.,Stream
+DRSN28,Dead Run stream synoptic station 28,39.315167,-76.726988,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is 1400 m upstream of DRKR.,Stream
+DRSN29,Dead Run stream synoptic station 29,39.315353,-76.727487,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is 1450 m upstream of DRKR.,Stream
+DRSN29A,Dead Run stream synoptic station 29A,39.315447,-76.727747,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is a tributary outlet 1475 m upstream of DRKR.,Stream
+DRSN30,Dead Run stream synoptic station 30,39.315262,-76.727931,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is 1500 m upstream of DRKR.,Stream
+DRSN31,Dead Run stream synoptic station 31,39.315097,-76.728462,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is 1550 m upstream of DRKR.,Stream
+DRSN32,Dead Run stream synoptic station 32,39.314861,-76.728785,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is 1600 m upstream of DRKR.,Stream
+DRSN32A,Dead Run stream synoptic station 32A,39.31485,-76.728908,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is a tributary outlet 1610 m upstream of DRKR.,Stream
+DRSN33,Dead Run stream synoptic station 33,39.31468,-76.729164,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is 1650 m upstream of DRKR.,Stream
+DRSN34,Dead Run stream synoptic station 34,39.314446,-76.729585,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is 1700 m upstream of DRKR.,Stream
+DRSN35,Dead Run stream synoptic station 35,39.314236,-76.729967,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is 1750 m upstream of DRKR.,Stream
+DRSN36,Dead Run stream synoptic station 36,39.313993,-76.730422,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is 1800 m upstream of DRKR.,Stream
+DRSN37,Dead Run stream synoptic station 37,39.313784,-76.730763,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is 1850 m upstream of DRKR.,Stream
+DRSN38,Dead Run stream synoptic station 38,39.313605,-76.731149,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is 1900 m upstream of DRKR.,Stream
+DRSN39,Dead Run stream synoptic station 39,39.313403,-76.731608,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is 1950 m upstream of DRKR.,Stream
+DRSN40,Dead Run stream synoptic station 40,39.313212,-76.732017,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is 2000 m upstream of DRKR.,Stream
+DRSN40A,Dead Run stream synoptic station 40A,39.313108,-76.7322,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is a tributary outlet 2025 m upstream of DRKR.,Stream
+DRSN41,Dead Run stream synoptic station 41,39.313022,-76.732457,NAD83,99.13,NAVD88,,,,,Maryland,Baltimore,This site is 2050 m upstream of DRKR. The site is co-located with USGS stream gage 01589315 (DR4). The USGS Hydrologic Unit 02060003.  Watershed area draining to this location is 5.84 sq km as determined by Andew J. Miller at UMBC using GIS. ,Stream
+DRSN42,Dead Run stream synoptic station 42,39.312934,-76.732925,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is 2100 m upstream of DRKR.,Stream
+DRSN43,Dead Run stream synoptic station 43,39.3128,-76.733368,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is 2150 m upstream of DRKR.,Stream
+DRSN44,Dead Run stream synoptic station 44,39.312666,-76.73378,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is 2200 m upstream of DRKR.,Stream
+DRSN45,Dead Run stream synoptic station 45,39.312667,-76.73436,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is 2250 m upstream of DRKR.,Stream
+DRSN46,Dead Run stream synoptic station 46,39.31257,-76.73482,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is 2300 m upstream of DRKR.,Stream
+DRSN46A,Dead Run stream synoptic station 46A,39.312406,-76.735028,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is piped dry weather flow 2315 m upstream of DRKR.,Stream
+DRSN46B,Dead Run stream synoptic station 46B,39.312267,-76.735167,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is piped dry weather flow 2335 m upstream of DRKR.,Stream
+DRSN47,Dead Run stream synoptic station 47,39.312316,-76.735101,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is 2350 m upstream of DRKR.,Stream
+DRSN48,Dead Run stream synoptic station 48,39.312017,-76.735335,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is 2400 m upstream of DRKR.,Stream
+DRSN49,Dead Run stream synoptic station 49,39.311656,-76.735335,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is 2450 m upstream of DRKR.,Stream
+DRSN50,Dead Run stream synoptic station 50,39.311295,-76.735453,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is 2500 m upstream of DRKR.,Stream
+DRSN51,Dead Run stream synoptic station 51,39.310932,-76.73557,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is 2550 m upstream of DRKR.,Stream
+DRSN52,Dead Run stream synoptic station 52,39.310614,-76.735746,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is 2600 m upstream of DRKR.,Stream
+DRSN53,Dead Run stream synoptic station 53,39.310322,-76.736011,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is 2650 m upstream of DRKR.,Stream
+DRSN53A,Dead Run stream synoptic station 53A,39.310275,-76.736178,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is 2675 m upstream of DRKR.,Stream
+DRSN54,Dead Run stream synoptic station 54,39.310148,-76.736472,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is 2700 m upstream of DRKR.,Stream
+DRSN55,Dead Run stream synoptic station 55,39.309926,-76.736832,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is 2750 m upstream of DRKR.,Stream
+DRSN55A,Dead Run stream synoptic station 55A,39.309828,-76.736989,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is a tributary outlet 2775 m upstream of DRKR.,Stream
+DRSN56,Dead Run stream synoptic station 56,39.309744,-76.737227,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is 2800 m upstream of DRKR.,Stream
+DRSN57,Dead Run stream synoptic station 57,39.309561,-76.737703,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is 2850 m upstream of DRKR.,Stream
+DRSN57A,Dead Run stream synoptic station 57A,39.309425,-76.737883,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is a tributary outlet 2875 m upstream of DRKR.,Stream
+DRSN58,Dead Run stream synoptic station 58,39.309433,-76.738203,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is 2900 m upstream of DRKR.,Stream
+DRSN59,Dead Run stream synoptic station 59,39.309575,-76.738714,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is 2950 m upstream of DRKR.,Stream
+DRSN60,Dead Run stream synoptic station 60,39.30975,-76.739209,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is 3000 m upstream of DRKR.,Stream
+DRSN61,Dead Run stream synoptic station 61,39.309661,-76.739743,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is 3050 m upstream of DRKR.,Stream
+DRSN62,Dead Run stream synoptic station 62,39.309527,-76.740151,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is 3100 m upstream of DRKR.,Stream
+DRSN63,Dead Run stream synoptic station 63,39.309438,-76.740617,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is 3150 m upstream of DRKR.,Stream
+DRSN63A,Dead Run stream synoptic station 63A,39.309453,-76.740778,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is piped dry weather flow 3175 m upstream of DRKR.,Stream
+DRSN64,Dead Run stream synoptic station 64,39.309575,-76.741136,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is 3200 m upstream of DRKR.,Stream
+DRSN65,Dead Run stream synoptic station 65,39.309507,-76.74166,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is 3250 m upstream of DRKR.,Stream
+DRSN66,Dead Run stream synoptic station 66,39.309263,-76.74208,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is 3300 m upstream of DRKR.,Stream
+DRSN67,Dead Run stream synoptic station 67,39.309037,-76.742373,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is 3350 m upstream of DRKR.,Stream
+DRSN90,Dead Run stream synoptic station 90,39.300192,76.743433,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is 4500 m upstream of DRKR.,Stream
+DRSN91,Dead Run stream synoptic station 91,39.299832,-76.743553,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is 4550 m upstream of DRKR.,Stream
+DRSN92,Dead Run stream synoptic station 92,39.299426,-76.743496,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is 4600 m upstream of DRKR.,Stream
+DRSN93,Dead Run stream synoptic station 93,39.29902,-76.74344,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is 4650 m upstream of DRKR.,Stream
+DRSN94,Dead Run stream synoptic station 94,39.298614,-76.743383,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is 4700 m upstream of DRKR.,Stream
+DRSN95,Dead Run stream synoptic station 95,39.298208,-76.743327,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is 4750 m upstream of DRKR.,Stream
+DRSN95A,Dead Run stream synoptic station 95A,39.298042,-76.743303,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is piped dry weather flow 4775 m upstream of DRKR.,Stream
+DRSN96,Dead Run stream synoptic station 96,39.297803,-76.74327,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is 4800 m upstream of DRKR.,Stream
+DRSN97,Dead Run stream synoptic station 97,39.297412,-76.743262,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is 4850 m upstream of DRKR.,Stream
+DRSN98,Dead Run stream synoptic station 98,39.297014,-76.74334,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is 4900 m upstream of DRKR.,Stream
+DRSN99,Dead Run stream synoptic station 99,39.296634,-76.743461,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is 4950 m upstream of DRKR.,Stream
+DRSN100,Dead Run stream synoptic station 100,39.296268,-76.743752,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is 5000 m upstream of DRKR.,Stream
+DRSN100A,Dead Run stream synoptic station 100A,39.2961,-76.743956,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is piped dry weather flow 5025 m upstream of DRKR.,Stream
+DRSN101,Dead Run stream synoptic station 101,39.295974,-76.74403,NAD83,124.29,NAVD88,,,,,Maryland,Baltimore,This site is 5050 m upstream of DRKR. The site is co-located with USGS stream gage 01589312 (DR5).  The USGS Hydrologic Unit 02060003.  Watershed area draining to this location is 1.63 sq km as determined by Andew J. Miller at UMBC using GIS. ,Stream
+DRSN102,Dead Run stream synoptic station 102,39.295627,-76.744329,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is 5100 m upstream of DRKR.,Stream
+DRSN103,Dead Run stream synoptic station 103,39.295183,-76.744381,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is 5150 m upstream of DRKR.,Stream
+DRSN104,Dead Run stream synoptic station 104,39.294775,-76.74446,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is 5200 m upstream of DRKR.,Stream
+DRSN105,Dead Run stream synoptic station 105,39.294459,-76.744815,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is 5250 m upstream of DRKR.,Stream
+DRSN106,Dead Run stream synoptic station 106,39.294091,-76.74508,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is 5300 m upstream of DRKR.,Stream
+DRSN107,Dead Run stream synoptic station 107,39.293725,-76.745198,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is 5350 m upstream of DRKR.,Stream
+DRSN108,Dead Run stream synoptic station 108,39.293319,-76.745136,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is 5400 m upstream of DRKR.,Stream
+DRSN109,Dead Run stream synoptic station 109,39.292997,-76.745084,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is 5450 m upstream of DRKR.,Stream
+DRSN110,Dead Run stream synoptic station 110,39.29259,-76.745144,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is 5500 m upstream of DRKR.,Stream
+DRSN111,Dead Run stream synoptic station 111,39.292309,-76.745431,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is 5550 m upstream of DRKR.,Stream
+DRSN112,Dead Run stream synoptic station 112,39.291966,-76.745628,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is 5600 m upstream of DRKR.,Stream
+DRSN113,Dead Run stream synoptic station 113,39.291609,-76.745782,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is 5650 m upstream of DRKR.,Stream
+DRSN113A,Dead Run stream synoptic station 113A,39.291275,-76.745886,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is a tributary outlet 5675 m upstream of DRKR.,Stream
+DRSN122,Dead Run stream synoptic station 122,39.29122,-76.745557,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is 5700 m upstream of DRKR.,Stream
+DRSN122A,Dead Run stream synoptic station 122A,39.290897,-76.745664,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is a tributary outlet 5725 m upstream of DRKR.,Stream
+DRSN121,Dead Run stream synoptic station 121,39.290834,-76.745558,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is 5750 m upstream of DRKR.,Stream
+DRSN120,Dead Run stream synoptic station 120,39.290532,-76.745308,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is 5800 m upstream of DRKR.,Stream
+DRSN119,Dead Run stream synoptic station 119,39.290444,-76.74484,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is 5850 m upstream of DRKR.,Stream
+DRSN118,Dead Run stream synoptic station 118,39.290313,-76.744371,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is 5900 m upstream of DRKR.,Stream
+DRSN117,Dead Run stream synoptic station 117,39.290394,-76.743839,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is 5950 m upstream of DRKR.,Stream
+DRSN116,Dead Run stream synoptic station 116,39.290483,-76.743293,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is 6000 m upstream of DRKR.,Stream
+DRSN115,Dead Run stream synoptic station 115,39.290392,-76.742829,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,This site is 6050 m upstream of DRKR.,Stream
+TR15A,"Dead Run transect 15, well 15A",39.295925,-76.744292,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,The well screen opening is from 4.5476 m to 4.8524 m below land surface.,Well
+TR15B,"Dead Run transect 15, well 15B",39.295906,-76.744308,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,The well screen opening is from 7.1109 m to 7.4157 m below land surface.,Well
+TR15C,"Dead Run transect 15, well 15C",39.295856,-76.744178,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,The well screen opening is from 2.2219 m to 2.5267 m below land surface.,Well
+TR15D,"Dead Run transect 15, well 15D",39.295842,-76.744197,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,The well screen opening is from 4.9651 m to 5.2699 m below land surface.,Well
+TR15E,"Dead Run transect 15, well 15E",39.295811,-76.7441,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,The well screen opening is from 2.1793 m to 2.4841 m below land surface.,Well
+TR15F,"Dead Run transect 15, well 15F",39.2958,-76.744111,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,The well screen opening is from 4.8585 m to 5.1633 m below land surface.,Well
+TR15G,"Dead Run transect 15, well 15G",39.295753,-76.743997,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,The well screen opening is from 3.8404 m to 4.1452 m below land surface.,Well
+TR15H,"Dead Run transect 15, well 15H",39.295739,-76.744008,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,The well screen opening is from 7.5438 m to 7.8486 m below land surface.,Well
+TR16C,"Dead Run transect 16, well 16C",39.293286,-76.745158,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,The well screen opening is from 2.2311 m to 2.5359 m below land surface.,Well
+TR16D,"Dead Run transect 16, well 16D",39.293275,-76.745153,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,The well screen opening is from 5.1602 m to 5.465 m below land surface.,Well
+TR16E,"Dead Run transect 16, well 16E",39.293283,-76.745081,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,The well screen opening is from 2.289 m to 2.5938 m below land surface.,Well
+TR16F,"Dead Run transect 16, well 16F",39.293306,-76.745081,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,The well screen opening is from 5.2273 m to 5.5321 m below land surface.,Well
+TR17A,"Dead Run transect 17, well 17A",39.291875,-76.745942,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,The well screen opening is from 2.8895 m to 3.1943 m below land surface.,Well
+TR17B,"Dead Run transect 17, well 17B",39.291878,-76.745939,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,The well screen opening is from 5.1937 m to 5.4985 m below land surface.,Well
+TR17C,"Dead Run transect 17, well 17C",39.291825,-76.745792,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,The well screen opening is from 1.5179 m to 1.8227 m below land surface.,Well
+TR17D,"Dead Run transect 17, well 17D",39.291814,-76.7458,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,The well screen opening is from 4.7091 m to 5.0139 m below land surface.,Well
+TR17E,"Dead Run transect 17, well 17E",39.291806,-76.745667,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,The well screen opening is from 1.7282 m to 2.033 m below land surface.,Well
+TR17F,"Dead Run transect 17, well 17F",39.291797,-76.745672,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,The well screen opening is from 4.6329 m to 4.9377 m below land surface.,Well
+TR17G,"Dead Run transect 17, well 17G",39.291736,-76.7455,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,The well screen opening is from 5.5534 m to 5.8582 m below land surface.,Well
+TR17H,"Dead Run transect 17, well 17H",39.291744,-76.745486,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,The well screen opening is from 3.8039 m to 4.1087 m below land surface.,Well
+TR19A,"Dead Run transect 19, well 19A",39.290189,-76.744889,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,The well screen opening is from 2.7462 m to 3.051 m below land surface.,Well
+TR19B,"Dead Run transect 19, well 19B",39.290186,-76.744925,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,The well screen opening is from 4.7609 m to 5.0657 m below land surface.,Well
+TR19C,"Dead Run transect 19, well 19C",39.29035,-76.744797,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,The well screen opening is from 2.5755 m to 2.8803 m below land surface.,Well
+TR19D,"Dead Run transect 19, well 19D",39.290361,-76.744817,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,The well screen opening is from 5.2699 m to 5.5747 m below land surface.,Well
+TR19E,"Dead Run transect 19, well 19E",39.29045,-76.744706,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,The well screen opening is from 3.429 m to 3.7338 m below land surface.,Well
+TR19F,"Dead Run transect 19, well 19F",39.290456,-76.744722,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,The well screen opening is from 5.5565 m to 5.8613 m below land surface.,Well
+TR19G,"Dead Run transect 19, well 19G",39.290697,-76.744603,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,The well screen opening is from 7.1231 m to 7.4279 m below land surface.,Well
+TR20A,"Dead Run transect 20, well 20A",39.290206,-76.742853,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,The well screen opening is from 2.2555 m to 2.5603 m below land surface.,Well
+TR20B,"Dead Run transect 20, well 20B",39.290203,-76.742819,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,The well screen opening is from 5.9009 m to 6.2057 m below land surface.,Well
+TR20C,"Dead Run transect 20, well 20C",39.290289,-76.742869,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,The well screen opening is from 2.0421 m to 2.3469 m below land surface.,Well
+TR20D,"Dead Run transect 20, well 20D",39.2903,-76.74285,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,The well screen opening is from 4.5994 m to 4.9042 m below land surface.,Well
+TR20E,"Dead Run transect 20, well 20E",39.290431,-76.742867,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,The well screen opening is from 2.1549 m to 2.4597 m below land surface.,Well
+TR20F,"Dead Run transect 20, well 20F",39.290442,-76.742853,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,The well screen opening is from 5.0413 m to 5.3461 m below land surface.,Well
+TR20G,"Dead Run transect 20, well 20G",39.290583,-76.742847,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,The well screen opening is from 2.8437 m to 3.1485 m below land surface.,Well
+TR20H,"Dead Run transect 20, well 20H",39.290578,-76.742867,NAD83,-9999,NAVD88,,,,,Maryland,Baltimore,The well screen opening is from 4.7244 m to 5.0292 m below land surface.,Well

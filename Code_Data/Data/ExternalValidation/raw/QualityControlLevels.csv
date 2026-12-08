@@ -1,0 +1,6 @@
+QualityControlLevelCode,Definition,Explanation,,
+0,Temperature data are raw (unedited).,Temperature data are downloaded from the sensor and unedited.,,
+1,Turbidity and temperature data are edited.,Data are edited at the time of data download. Erroneous turbidity values resulting from burial of the sensor In sediment are removed. Missing values are interpolated where feasible.  Data are adjusted for periodic calibrations. Temperature data are reviewed for missing data at the time of data download. Values missing  from power loss are interpolated where feasible (for short periods of time)., , 
+2,Suspended sediment data are a derived product.,Suspended sediment data are derived from turbidity data through application of a site-specific turbidity-suspended sediment power-law correlation.,,
+3,Data from ICS are reviewed and edited.,"Values below detection limits are replaced with ""nd"".",,
+4,Data from an analytical instrument are reviewed.,Data are reviewed to ensure that the instrument is functioning as intended. ,,

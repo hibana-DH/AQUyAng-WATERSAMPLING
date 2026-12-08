@@ -1,0 +1,32 @@
+{
+  "variables": {
+    "Chloride_1": {
+      "label": "Chloride",
+      "unit": "mg/L",
+      "source_code": "Chloride_1"
+    },
+    "Fluoride_1": {
+      "label": "Fluoride",
+      "unit": "mg/L",
+      "source_code": "Fluoride_1"
+    },
+    "Nitrate_nitrogen_1": {
+      "label": "Nitrate as N",
+      "unit": "mg/L",
+      "source_code": "Nitrate_nitrogen_1"
+    },
+    "Sulfate_1": {
+      "label": "Sulfate",
+      "unit": "mg/L",
+      "source_code": "Sulfate_1"
+    }
+  },
+  "chainage_m": "Distance upstream of DRKR, extracted from original site comments",
+  "fold": "Historical chainage-sorted site index modulo 5",
+  "prediction_scale": "Concentration divided by historical SD for the corresponding ion",
+  "normalization": "Available historical site-specific means removed before kriging and restored for output; nitrate uses the second historical campaign",
+  "source_anomalies": [
+    "Variables.csv Chloride entries have an erroneous Fluoride label; raw values and codes retained.",
+    "Sites_all.csv DRSN90 longitude is positive; no geographic coordinate used in this analysis."
+  ]
+}

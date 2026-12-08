@@ -1,0 +1,15 @@
+{
+  "protocol_sha256": "737d9c734840733d8c7231d66813b30b9a2e706608add804f68a27425ff9f2d0",
+  "code_sha256_before_comparisons": "a7c779e9d73b028ba7edfe59c33fffa84d5bdc1291d4cd62ee802b1348c8a954",
+  "raw_sha256": {
+    "est_guidelines_20261022.html": "0ca10d64f608bef81fd145b81cf36feead0942d6b1f9077cb7497213d29ea105",
+    "Methods.csv": "c5ebc6a0efe436a3c52b2f3b42b3d5a95c25dcc9753a18af097c3f2294699951",
+    "paper_crossref.json": "b26a57bfb216d4f4102b54265a2802a36250bd582b4f7d5f9ec275bd6ead2417",
+    "QualityControlLevels.csv": "1e34e89fa2f2221454e03efce1e9283bee35ea608f90869ab01d5614bf610a59",
+    "repository_files.json": "477b1d505b62b4d9d6b46d297583ac32702040695b86d7cb95259e07ed5f78a5",
+    "science_metadata.xml": "6e42f6b7d3f828229f96f3988fb15ec14f50def7cd18e3907cd4f7c5b57e874c",
+    "Sites_all.csv": "53ff7e907c5654062f0d682ab9c560a22c3a4f3f6de7e3812f918ad8a4e6fcec",
+    "Synoptic_DataValues.csv": "eb6b64566b72ea67fbda55628b3d1492e8895527b370421fd205fe09a194b97d",
+    "Variables.csv": "c6e7497feabf0e761ce04d50b87beb507abe5ffd36f07e19f8dd6f603ad41782"
+  }
+}

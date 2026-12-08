@@ -1,0 +1,106 @@
+{
+  "version": "2026-10-18-without-regional-objective",
+  "primary_method": "information_coverage_route",
+  "baseline": "coverage_route",
+  "coverage_eligibility_ratio": 0.9,
+  "information_shortlist": 3,
+  "spatial_length_scale_m": 10000,
+  "environmental_squared_length_scale": 5.0,
+  "spatial_kernel_weight": 0.5,
+  "environmental_kernel_weight": 0.5,
+  "observation_noise_variance": 0.25,
+  "region_or_cumulative_selection_term": false,
+  "budgets": [
+    10,
+    25,
+    49,
+    100,
+    200,
+    400
+  ],
+  "candidate_pool_sizes": [
+    1000,
+    2000,
+    4000,
+    8000,
+    16000
+  ],
+  "bank_seeds": [
+    2026101870,
+    2026101871,
+    2026101872
+  ],
+  "evaluation_seed": 2026101879,
+  "truth_feature_seed_base": 2026101880,
+  "truth_draw_seed_base": 2026101890,
+  "truth_noise_seed_base": 2026101910,
+  "simulated_draws": 256,
+  "finite_features": 512,
+  "scenarios": [
+    {
+      "name": "near_matched",
+      "space": 1.0,
+      "feature": 2.23606797749979,
+      "space_weight": 0.5,
+      "new_noise": 0.25,
+      "shift": false
+    },
+    {
+      "name": "short_correlation",
+      "space": 0.5,
+      "feature": 1.118033988749895,
+      "space_weight": 0.8,
+      "new_noise": 0.25,
+      "shift": false
+    },
+    {
+      "name": "long_correlation",
+      "space": 2.0,
+      "feature": 4.47213595499958,
+      "space_weight": 0.8,
+      "new_noise": 0.25,
+      "shift": false
+    },
+    {
+      "name": "regional_shift",
+      "space": 1.0,
+      "feature": 2.23606797749979,
+      "space_weight": 0.5,
+      "new_noise": 0.25,
+      "shift": true
+    },
+    {
+      "name": "high_new_noise",
+      "space": 1.0,
+      "feature": 2.23606797749979,
+      "space_weight": 0.5,
+      "new_noise": 1.0,
+      "shift": false
+    }
+  ],
+  "depot": {
+    "latitude": 30.62467551020408,
+    "longitude": 104.0114024489796,
+    "road_node_id": 4987534934,
+    "snap_distance_km": 0.14959133287266627
+  },
+  "extent": {
+    "candidate_coordinate_records": 776.0,
+    "chengdu_extent_records": 773.0,
+    "min_latitude": 30.04,
+    "max_latitude": 30.928,
+    "min_longitude": 103.0037,
+    "max_longitude": 104.993
+  },
+  "route_distance": "great-circle NN/2-opt tour proxy, not road travel",
+  "selection_response_policy": "2023 training only; no fresh candidate chemistry",
+  "original_selection_freeze_utc": "2026-10-18T04:32:04.313084+00:00",
+  "public_map_mask_fraction": 0.3,
+  "local_and_river_coverage_weights": [
+    0.5,
+    0.5
+  ],
+  "initial_test_status": "post-hoc reorganization of already evaluated frozen plans; not a new blind test",
+  "paired_MC_bootstrap_seed": 2026101821,
+  "paired_MC_bootstrap_iterations": 1000
+}

@@ -1,0 +1,11 @@
+﻿sampling_year,modality,matrix,matrix_confidence,analyte_records,numeric_records,matched_records,h_flagged_records,negative_toc_records,unique_raw_coordinates,unique_matched_points
+2023,EEM,water,user_rule_all_unmarked_samples_are_water,170,170,168,0,0,85,83
+2023,ICP,soil_extract,explicit_raw_marker,9,9,0,1,0,1,0
+2023,ICP,water,user_rule_all_unmarked_samples_are_water,1089,1088,1071,31,0,118,116
+2023,TOC,water,user_rule_all_unmarked_samples_are_water,339,336,324,0,60,104,93
+2023,pH,water,user_rule_all_unmarked_samples_are_water,424,367,424,0,0,98,98
+2024,EEM,water,user_rule_all_unmarked_samples_are_water,176,176,174,0,0,88,87
+2024,ICP,soil_extract,explicit_raw_marker,9,9,0,0,0,1,0
+2024,ICP,water,user_rule_all_unmarked_samples_are_water,891,890,882,0,0,98,95
+2024,TOC,water,user_rule_all_unmarked_samples_are_water,297,297,297,0,48,95,95
+2024,pH,water,user_rule_all_unmarked_samples_are_water,182,94,182,0,0,90,90

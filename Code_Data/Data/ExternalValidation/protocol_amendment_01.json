@@ -1,0 +1,9 @@
+{
+  "date": "2026-10-22",
+  "comparison_results_seen": false,
+  "reason": "The first execution stopped in data preparation because all 100 nitrate records from 2014-09-19 are -9999. No selection sequences or performance comparisons had been computed.",
+  "history_support": "Require chloride, fluoride and sulfate in both historical campaigns and nitrate in 2015-05-06.",
+  "historical_mean": "Average available historical concentrations at each site; nitrate has one available historical observation.",
+  "response_scale": "Per-ion population SD of all available historical concentrations on the retained sites.",
+  "other_settings": "All four evaluation campaigns, four ions, budgets, methods, kernel definitions and reporting rules remain as specified in protocol.json."
+}

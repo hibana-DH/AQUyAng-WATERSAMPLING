@@ -1,0 +1,21 @@
+{
+  "protocol": "b3b1f86ad66dae3b8593bed8c24b4a4dfec84dee5a7c91dd5bf58aeede4eb837",
+  "inputs": {
+    "bank0_candidate_features.csv": "62b3d76a70d3a617049f2990b14e0563e05c8762a892a1113b7b3f552ac71056",
+    "bank0_coverage.npz": "182a71cb94f19d3a2916c0d7ab5703bc7732c857f181190473353fe98b25d710",
+    "bank0_public_river_projection.csv": "0410bd005f803506a19f3869d327d926d639e594667ff2bfcb59d4882a045353",
+    "bank0_sampling_positions.csv": "1b5687a5221a4f36b5350ec206105dfaefcb25b1ba23b304cf6391746a6288dc",
+    "bank1_candidate_features.csv": "f1a30e61021fa4c0bade78022e84da6fe5c849ca68ac1fe93c517e99cedc6e5a",
+    "bank1_coverage.npz": "07d2af25c48243ffc626f086f13b01155beaecb1fb5658e0ce41d0efdb7aac14",
+    "bank1_public_river_projection.csv": "3b1a54114f10a3abdbe583b0dede72a165b8030c409a1152249e43c2d728d124",
+    "bank1_sampling_positions.csv": "f68245d3c401b69483aa3264fde3c798d062e5fd10520f080496b6014afecab6",
+    "bank2_candidate_features.csv": "d43a075685e36474c7e906e6965ee98ef6007af43eb131c8ddf7ff6e9322cc14",
+    "bank2_coverage.npz": "ec2bf17b86aa40fb0af9fed255143f55d77af21eaaffcf2e906ddf16b9f90b91",
+    "bank2_public_river_projection.csv": "0be2631cd9d61b3b3ad3b5a7e0bc1adb37383dbd195fcfa08d85ba1a345d5373",
+    "bank2_sampling_positions.csv": "bdaa795f8ac6971449f3319f63f6718afb33a8e514f6905a22130b8e5e89eb72",
+    "evaluation_targets.csv": "7afbd3cb1bdf21adadb8c02ae2ec14daf367b2a740580283e2b0da6c7a984260",
+    "frozen_sampling_sequences.csv": "f22c2f55bacb770f95c9dcd8670a554aa6783e2a68b25eca3f09642c284dd82b",
+    "planning_targets.csv": "9a40b3e6dfda5accadf070703278b4d83e225b12ae0093ac7a0e9455300ef104",
+    "training_2023.csv": "68469c118304f41f6fb3eab774a58b89994cbde09df37f1676e0743f0e79faa1"
+  }
+}

@@ -1,0 +1,13 @@
+VariableCode,VariableName,VariableUnitsName,DataType,SampleMedium,ValueType,IsRegular,TimeSupport,TimeUnitsName,GeneralCategory,NoDataValue
+Fluoride_1,"Fluoride, dissolved",milligrams per liter,Sporadic,Surface water,Sample,FALSE,0,minute,Water Quality,-9999
+Chloride_1,"Fluoride, dissolved",milligrams per liter,Sporadic,Surface water,Sample,FALSE,0,minute,Water Quality,-9999
+Nitrate_nitrogen_1,"Nitrogen, dissolved nitrate (NO3)",milligrams per liter,Sporadic,Surface water,Sample,FALSE,0,minute,Water Quality,-9999
+Sulfate_1,"Sulfate, dissolved",milligrams per liter,Sporadic,Surface water,Sample,FALSE,0,minute,Water Quality,-9999
+Fluoride_2,"Fluoride, dissolved",milligrams per liter,Sporadic,Groundwater,Sample,FALSE,0,minute,Water Quality,-9999
+Chloride_2,"Fluoride, dissolved",milligrams per liter,Sporadic,Groundwater,Sample,FALSE,0,minute,Water Quality,-9999
+Nitrate_nitrogen_2,"Nitrogen, dissolved nitrate (NO3)",milligrams per liter,Sporadic,Groundwater,Sample,FALSE,0,minute,Water Quality,-9999
+Sulfate_2,"Sulfate, dissolved",milligrams per liter,Sporadic,Groundwater,Sample,FALSE,0,minute,Water Quality,-9999
+d18O_1,delta-18O of H2O,per mille,Sporadic,Surface water,Sample,FALSE,0,minute,Water Quality,-9999
+d2H_1,delta-D of H2O,per mille,Sporadic,Surface water,Sample,FALSE,0,minute,Water Quality,-9999
+d18O_2,delta-18O of H2O,per mille,Sporadic,Groundwater,Sample,FALSE,0,minute,Water Quality,-9999
+d2H_2,delta-D of H2O,per mille,Sporadic,Groundwater,Sample,FALSE,0,minute,Water Quality,-9999

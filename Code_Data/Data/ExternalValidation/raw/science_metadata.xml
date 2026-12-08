@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:dcterms="http://purl.org/dc/terms/"
+  xmlns:hsterms="https://www.hydroshare.org/terms/"
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+>
+  <rdf:Description rdf:about="http://www.hydroshare.org/terms/CompositeResource">
+    <rdfs:isDefinedBy rdf:resource="https://www.hydroshare.org/terms/"/>
+    <rdfs:label>Composite Resource</rdfs:label>
+  </rdf:Description>
+  <hsterms:CompositeResource rdf:about="http://www.hydroshare.org/resource/be7a2940f47442229a151c151c281c08">
+    <dcterms:bibliographicCitation>Welty, C., J. Kemper (2026). Water quality synoptic data for Dead Run, Baltimore County, MD USA, HydroShare, http://www.hydroshare.org/resource/be7a2940f47442229a151c151c281c08</dcterms:bibliographicCitation>
+    <dc:subject>UrbanCZ</dc:subject>
+    <dc:creator>
+      <rdf:Description>
+        <hsterms:creatorOrder rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</hsterms:creatorOrder>
+        <hsterms:organization>University of Maryland;Baltimore County</hsterms:organization>
+        <hsterms:name>Welty, Claire</hsterms:name>
+        <hsterms:email>weltyc@umbc.edu</hsterms:email>
+      </rdf:Description>
+    </dc:creator>
+    <dc:date>
+      <dcterms:created>
+        <rdf:value>2022-06-29T20:08:14.152426+00:00</rdf:value>
+      </dcterms:created>
+    </dc:date>
+    <dc:relation>
+      <rdf:Description>
+        <dcterms:references>https://waterdata.usgs.gov/md/nwis/uv/?site_no=01589330</dcterms:references>
+      </rdf:Description>
+    </dc:relation>
+    <dc:language>eng</dc:language>
+    <dc:subject>CZNet</dc:subject>
+    <dc:title>Water quality synoptic data for Dead Run, Baltimore County, MD USA</dc:title>
+    <dc:coverage>
+      <dcterms:box>
+        <rdf:value>name=Woodlawn, MD; northlimit=39.3388; eastlimit=-76.7143; southlimit=39.2837; westlimit=-76.7675; units=Decimal degrees; projection=WGS 84 EPSG:4326</rdf:value>
+      </dcterms:box>
+    </dc:coverage>
+    <dc:identifier>
+      <rdf:Description>
+        <hsterms:hydroShareIdentifier rdf:resource="http://www.hydroshare.org/resource/be7a2940f47442229a151c151c281c08"/>
+      </rdf:Description>
+    </dc:identifier>
+    <dc:coverage>
+      <dcterms:period>
+        <rdf:value>start=2014-09-01T00:00:00; end=2020-09-01T00:00:00</rdf:value>
+      </dcterms:period>
+    </dc:coverage>
+    <dc:date>
+      <dcterms:modified>
+        <rdf:value>2026-03-17T16:27:59.764853+00:00</rdf:value>
+      </dcterms:modified>
+    </dc:date>
+    <dc:description>
+      <rdf:Description>
+        <dcterms:abstract>This resource includes water quality data from synoptic sampling of streams and wells in Dead Run watershed, Baltimore County, MD.  The stream network was sampled from the outlet at Dead Run Franklintown (DRKR) to the headwaters (Winters Lane in DR5) every 50 m over 5 km, after approximately 10 days of no rain, 2 to 3 times per year from 2014 - 2017. In addition, DR5 headwaters were sampled every 50 m over 1 km approximately monthly from 2017 - 2020.  A network of 35 point piezometers in the DR5 subwatershed were also sampled 2-3 times per year from 2017 - 2020.  Stream and well samples were analyzed for chloride, fluoride, nitrate-nitrogen and sulfate on a Dionex ion chromatography system. A subset of samples was also analyzed for d18O and d2H on a Picarro 2120-i water isotope analyzer. Three of the synoptic sampling sites are co-located with USGS stream gaging stations 01589315 (DR4), 01589312 (DR5), and 01589330 (DRKR).</dcterms:abstract>
+      </rdf:Description>
+    </dc:description>
+    <dc:relation>
+      <rdf:Description>
+        <dcterms:references>https://waterdata.usgs.gov/md/nwis/uv?site_no=01589312</dcterms:references>
+      </rdf:Description>
+    </dc:relation>
+    <hsterms:awardInfo>
+      <rdf:Description>
+        <hsterms:awardTitle>Frameworks:Collaborative Proposal: Software Infrastructure for Transformative Urban Sustainability Research</hsterms:awardTitle>
+        <hsterms:awardNumber>1931283</hsterms:awardNumber>
+        <hsterms:fundingAgencyName>National Science Foundation</hsterms:fundingAgencyName>
+        <hsterms:fundingAgencyURL rdf:resource="https://www.nsf.gov/awardsearch/showAward?AWD_ID=1931283"/>
+      </rdf:Description>
+    </hsterms:awardInfo>
+    <dc:creator>
+      <rdf:Description>
+        <hsterms:creatorOrder rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</hsterms:creatorOrder>
+        <hsterms:name>Kemper, John</hsterms:name>
+        <hsterms:email>john.kemper@colostate.edu</hsterms:email>
+        <hsterms:organization>Colorado State University</hsterms:organization>
+        <hsterms:address>Colorado, US</hsterms:address>
+      </rdf:Description>
+    </dc:creator>
+    <dc:relation>
+      <rdf:Description>
+        <dcterms:isPartOf>Welty, C. (2026). Dead Run Data Collection, HydroShare, http://www.hydroshare.org/resource/95cea97da29c44009730a5b942cedc2a</dcterms:isPartOf>
+      </rdf:Description>
+    </dc:relation>
+    <dc:relation>
+      <rdf:Description>
+        <dcterms:references>https://waterdata.usgs.gov/md/nwis/uv?site_no=01589315</dcterms:references>
+      </rdf:Description>
+    </dc:relation>
+    <dc:rights>
+      <rdf:Description>
+        <hsterms:rightsStatement>This resource is shared under the Creative Commons Attribution CC BY.</hsterms:rightsStatement>
+        <hsterms:URL rdf:resource="http://creativecommons.org/licenses/by/4.0/"/>
+      </rdf:Description>
+    </dc:rights>
+    <dc:subject>groundwater quality</dc:subject>
+    <dc:subject>stream water quality</dc:subject>
+    <hsterms:awardInfo>
+      <rdf:Description>
+        <hsterms:awardNumber>2012340</hsterms:awardNumber>
+        <hsterms:fundingAgencyName>National Science Foundation</hsterms:fundingAgencyName>
+        <hsterms:fundingAgencyURL rdf:resource="https://www.nsf.gov/awardsearch/showAward?AWD_ID=2012340"/>
+        <hsterms:awardTitle>Collaborative Research: Network Cluster: Urban Critical Zone processes along the Piedmont-Coastal Plain transition</hsterms:awardTitle>
+      </rdf:Description>
+    </hsterms:awardInfo>
+    <dc:subject>urban</dc:subject>
+    <dc:subject>synoptic sampling</dc:subject>
+    <dc:type rdf:resource="https://www.hydroshare.org/terms/CompositeResource"/>
+  </hsterms:CompositeResource>
+</rdf:RDF>

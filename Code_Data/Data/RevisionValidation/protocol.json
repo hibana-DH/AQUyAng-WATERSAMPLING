@@ -1,0 +1,177 @@
+{
+  "created_utc": "2026-10-20T07:09:09.709576+00:00",
+  "primary_method": "information_coverage_route",
+  "cumulative_objective": false,
+  "scope": "Prospective additional simulation draws; retrospective chemical replay.",
+  "fixed_main_algorithm": {
+    "eligibility": 0.9,
+    "shortlist": 3,
+    "length_m": 10000,
+    "noise": 0.25
+  },
+  "main_design": {
+    "banks": [
+      0,
+      1,
+      2
+    ],
+    "pools": [
+      8000,
+      16000
+    ],
+    "sequence_length": 400,
+    "reference_counts": [
+      100,
+      200,
+      300
+    ],
+    "equal_counts": [
+      100,
+      200,
+      400
+    ]
+  },
+  "comparators": [
+    "coverage_route",
+    "coverage_information_per_cost",
+    "coverage_point_variance_route",
+    "information_route",
+    "random",
+    "spatial_stratified"
+  ],
+  "random_repetitions": 8,
+  "sample_prices": [
+    100,
+    500,
+    1000
+  ],
+  "travel_price": 2.1,
+  "main_price": 500,
+  "stopping": "First unaffordable single-site prefix",
+  "final_support_requirement": "At least 90% of coverage-route support at its reference prefix",
+  "final_support_sensitivity": [
+    0.85,
+    0.9,
+    0.95,
+    1.0
+  ],
+  "primary_endpoint": "Paired independent source-field mean squared error at common cost",
+  "feasibility": "Each method must meet the same stated final support requirement; all outcomes retained",
+  "scenarios": [
+    {
+      "name": "local_point_sources",
+      "length_m": 5000.0,
+      "width_m": 1000.0,
+      "activation": false
+    },
+    {
+      "name": "long_transport",
+      "length_m": 20000.0,
+      "width_m": 3000.0,
+      "activation": false
+    },
+    {
+      "name": "rainfall_triggered",
+      "length_m": 10000.0,
+      "width_m": 2000.0,
+      "activation": true
+    }
+  ],
+  "draws_per_scenario": 128,
+  "sources_per_draw": 32,
+  "source_seed": 2026102040,
+  "noise_seed": 2026106040,
+  "bootstrap_seed": 2026109040,
+  "bootstrap_unit": "Realization resampled jointly across all banks and sizes within scenario",
+  "high_value_endpoint": "MSE at top 10% latent target values within each realization",
+  "uncertainty_check": "Spatial Spearman correlation of latent variance and MC-mean squared error",
+  "screening": {
+    "bank": 0,
+    "pool": 4000,
+    "count": 200,
+    "variants": [
+      {
+        "name": "default"
+      },
+      {
+        "name": "eligibility_0.8",
+        "eligibility": 0.8
+      },
+      {
+        "name": "eligibility_1.0",
+        "eligibility": 1.0
+      },
+      {
+        "name": "shortlist_1",
+        "shortlist": 1
+      },
+      {
+        "name": "shortlist_5",
+        "shortlist": 5
+      },
+      {
+        "name": "space_5km",
+        "length": 5000
+      },
+      {
+        "name": "space_20km",
+        "length": 20000
+      },
+      {
+        "name": "noise_0.1",
+        "noise": 0.1
+      },
+      {
+        "name": "noise_0.5",
+        "noise": 0.5
+      },
+      {
+        "name": "river_weight_0.25",
+        "river_weight": 0.25
+      },
+      {
+        "name": "river_weight_0.75",
+        "river_weight": 0.75
+      },
+      {
+        "name": "extra_mask_0.3",
+        "extra_mask": 0.3
+      },
+      {
+        "name": "local_support_250m",
+        "support_m": 250
+      },
+      {
+        "name": "local_support_750m",
+        "support_m": 750
+      }
+    ]
+  },
+  "confirmation": {
+    "bank": 0,
+    "pools": [
+      8000,
+      16000
+    ],
+    "count": 400,
+    "variants": [
+      "eligibility_0.8",
+      "extra_mask_0.3"
+    ]
+  },
+  "sensitivity_selection": "Predeclared variants; no variant selected using favorable results",
+  "memory_limit_GiB": 1.5,
+  "blas_threads": 1,
+  "chemistry": "Same historical calibration for all compared methods; six spatial blocks",
+  "chemical_target_checks": [
+    "C",
+    "complete_three_domain_C",
+    "metal",
+    "carbon",
+    "ph_deviation",
+    "TOC",
+    "TC",
+    "IC"
+  ],
+  "qc_H_rule": "Author-specified nondetection status; omit flagged values; 0/.5/1 ug/L sensitivity"
+}

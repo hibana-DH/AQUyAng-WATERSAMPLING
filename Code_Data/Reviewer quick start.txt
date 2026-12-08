@@ -1,0 +1,29 @@
+Sampling and validation analyses
+
+From the extracted Code_Data directory, install the packages in Code/requirements.txt.
+The following versions were also tested together on a Windows 11 desktop with Python 3.12.16.
+
+    python -m pip install numpy==2.3.5 pandas==3.0.1 openpyxl==3.1.5
+
+Installation into a fresh virtual environment took about two minutes with some wheels cached.
+The CPU demonstration took about three seconds. These timings depend on the machine and connection.
+
+    python Code/run_selection.py --bank 0 --pool 1000 --samples 10 --output demo
+
+The CSV trace identifies each selected site, its coverage gain and its route insertion cost proxy.
+The JSON file lists zero-based candidate indices. The expected sequence is
+
+    [167, 139, 436, 75, 205, 178, 202, 681, 132, 631]
+
+For the independent Dead Run evaluation, run
+
+    python Code/external_validation.py
+
+Data/ExternalValidation/overall_comparisons.csv reports standardized mean squared error reductions.
+For the historical_signature kernel, reductions relative to random sampling are 49.03%, 34.53%
+and 24.71% at 10, 20 and 30 sites, respectively. The same file contains the other comparators.
+
+README.txt lists the analyses in execution order. Code/config.json gives the Chengdu model and
+selection parameters. The frozen inputs pair candidate rows, coverage indices and planning targets.
+For another candidate network, prepare those aligned inputs, the historical responses, spatial
+features and depot coordinates in the same schemas before running the selection routine.

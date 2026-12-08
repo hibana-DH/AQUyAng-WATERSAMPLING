@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "Please cite the associated manuscript and this software when reusing the custom code."
+type: software
+title: "Coverage gaps and monitoring objectives govern water sampling value in transforming cities"
+authors:
+  - family-names: Ding
+    given-names: Hao
+  - family-names: Yan
+    given-names: Qiuyue
+  - family-names: Yang
+    given-names: Dan
+  - family-names: He
+    given-names: Pan
+  - family-names: Ye
+    given-names: Yu
+  - family-names: Zhang
+    given-names: Congcong
+  - family-names: Zhu
+    given-names: Nengmin
+license: MIT
+abstract: "Custom software for coverage-constrained water-sampling selection, retrospective monitoring replays, uncertainty calibration and figure reproduction."
+keywords:
+  - water quality monitoring
+  - urban transformation
+  - sampling design
+  - uncertainty calibration
+  - reproducibility

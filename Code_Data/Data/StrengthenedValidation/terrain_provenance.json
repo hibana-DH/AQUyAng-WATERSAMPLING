@@ -1,0 +1,12 @@
+[
+  {
+    "file": "N30E103.hgt.gz",
+    "sha256": "a81c39180ddd6efd2c966ae408652b8d5909f521703560140fa3f583d52f184d",
+    "sampling": "every third SRTM node"
+  },
+  {
+    "file": "N30E104.hgt.gz",
+    "sha256": "aa80d7bc2ba3fb87293919ff1a85bb7884cdad6932a75306bb19e143eb59557b",
+    "sampling": "every third SRTM node"
+  }
+]

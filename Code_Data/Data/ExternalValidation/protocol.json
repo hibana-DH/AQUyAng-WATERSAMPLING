@@ -1,0 +1,73 @@
+{
+  "created_utc": "2026-10-22T08:58:09.675584+00:00",
+  "status": "Fixed after metadata inspection and before method comparisons",
+  "paper_doi": "10.1029/2021WR031804",
+  "repository": "https://www.hydroshare.org/resource/be7a2940f47442229a151c151c281c08/",
+  "license": "CC BY 4.0",
+  "dates": [
+    "2014-09-19",
+    "2015-05-06",
+    "2015-09-01",
+    "2015-10-26",
+    "2015-12-14",
+    "2016-04-21"
+  ],
+  "history_dates": [
+    "2014-09-19",
+    "2015-05-06"
+  ],
+  "evaluation_dates": [
+    "2015-09-01",
+    "2015-10-26",
+    "2015-12-14",
+    "2016-04-21"
+  ],
+  "variables": [
+    "Chloride_1",
+    "Fluoride_1",
+    "Nitrate_nitrogen_1",
+    "Sulfate_1"
+  ],
+  "site_rule": "Stream; DRSN-1 or DRSN followed by integers; chainage in site comments",
+  "site_exclusions": "Letter suffix sites (piped flow/tributary mouths); wells; later short-reach campaigns",
+  "measurement_rule": "QC 3, CensorCode nc, finite value >=0 and !=-9999; no detection-limit substitution",
+  "training_support": "Sites with all four ions available in both historical surveys",
+  "evaluation_support": "Historical support intersected with complete four-ion sites in each evaluation survey",
+  "folds": "Five interleaved spatial holdouts: index modulo 5 after sorting historical sites by chainage then SiteCode",
+  "candidate_rule": "All current eligible sites outside the heldout fold; target concentrations concealed",
+  "budgets": [
+    10,
+    20,
+    30
+  ],
+  "methods": [
+    "information_coverage_route",
+    "coverage_route",
+    "coverage_information_per_cost",
+    "coverage_point_variance_route",
+    "spatial_maximin",
+    "random"
+  ],
+  "random_repetitions": 32,
+  "seed": 2026102201,
+  "primary_kernel": "0.5 exp(-distance_m^2/(2*500^2)) + 0.5 exp(-historical_signature_squared_distance/8)",
+  "signature": "Mean of the two historical concentrations, standardized per ion by mean and SD across history-supported sites",
+  "secondary_kernel": "Spatial RBF only, length 500 m; all comparisons reported",
+  "noise_variance": 0.25,
+  "prior_mean": "Site-specific two-survey historical mean for each ion",
+  "response_scale": "SD of concentrations across the two historical surveys and history-supported sites, per ion",
+  "information_targets": "Eligible heldout sites; equal weights",
+  "coverage": "Union of +/-100 m chainage intervals, intersected with a fixed 25 m grid over the historical reach",
+  "coverage_eligibility": 0.9,
+  "information_shortlist": 3,
+  "route_proxy": "Closed along-reach distance from chainage zero: 2*max(selected chainage); not road or monetary cost",
+  "gain_cost_denominator": "1 + 0.1 * incremental route km",
+  "selection_ties": "SiteCode ascending",
+  "primary_endpoint": "Mean squared prediction error standardized by historical per-ion variance",
+  "aggregation": "Equal weights for four ions and four heldout campaigns; site-weighted means across the five folds; ratios of means",
+  "uncertainty_reporting": "Campaign-wise results and ranges; no independent-replicate confidence interval from nested folds",
+  "feasibility": "Report support relative to coverage+route and fraction >=90%; do not delete infeasible results",
+  "coordinate_issue": "DRSN90 positive longitude retained in raw file; coordinates not used in chainage model",
+  "dictionary_issue": "Chloride_1 name corrected from erroneous Fluoride in source dictionary using code, resource description and paper",
+  "interpretation": "External test of the sampling rule in a river-distance adaptation; not validation of Chengdu metal/carbon targets or real travel expenditure"
+}
