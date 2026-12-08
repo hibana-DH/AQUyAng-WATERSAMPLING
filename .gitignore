@@ -1,0 +1,24 @@
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Regenerated results and figures
+RenderedFigures/
+Recomputed_HK/
+Recomputed_Budgets/
+RecomputedDiagnostics/
+Code_Data/demo/
+GHSL_Tiles/
+
+# Local editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+~$*
+*.log
