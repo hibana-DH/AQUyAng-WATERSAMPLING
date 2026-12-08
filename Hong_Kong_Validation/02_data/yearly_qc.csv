@@ -1,0 +1,4 @@
+﻿year,raw_rows,station_dates,duplicate_station_dates,stations,river_labels,common_stations,common_rows,common_rivers,common_report_watercourses,nitrate_missing,below_limit,common_below_limit,months_multiple_dates,max_stations_on_one_day,coordinate_matched_rows
+2023,984,984,0,82,35,81,972,34,29,0,21,21,0,9,984
+2024,976,976,0,82,35,81,972,34,29,0,8,8,0,9,976
+2025,984,984,0,82,35,81,972,34,29,0,14,14,0,9,972

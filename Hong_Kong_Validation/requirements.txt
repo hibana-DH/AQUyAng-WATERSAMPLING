@@ -1,0 +1,6 @@
+# Compatible unified environment; individual stages used the versions documented in README.md.
+numpy>=2.2,<2.4
+pandas>=2.2,<3.1
+pypdf>=6.21,<7
+matplotlib>=3.10,<3.11
+Pillow>=11,<14

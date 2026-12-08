@@ -1,0 +1,121 @@
+{
+  "hk": {
+    "L_exp_all_km": 3.689294515771452,
+    "L_gau_all_km": 2.972646786138035,
+    "L_exp_floor_km": 2.675801213467728,
+    "c_inf": 0.02962030014050609,
+    "L_same_river_km": 13.140639264478141,
+    "r2_exp_bin": 0.91502541992599,
+    "area_hull_km2": 725.4201190596812,
+    "nn_all_81_km": 0.4740681794329227,
+    "pred_n": 13,
+    "pred_pool": 64.8,
+    "pred_d_geom_km": 7.470043347931488,
+    "pred_d_nn_prim_km": 3.7893154213387836,
+    "mse_red_vs_cov_pct": 6.8638857656583285,
+    "rmse_red_vs_cov_pct": 3.4565422722415473,
+    "mse_red_vs_rand_pct": 13.852069944431133,
+    "rmse_red_vs_rand_pct": 7.132637892089222
+  },
+  "chengdu_regional_N1k_k400": {
+    "J_red_pct": 2.042741550516117,
+    "d_geom_over_L": 0.6855916250881251,
+    "d_prim_nn_over_L": 0.32302374503949954,
+    "site_overlap_frac": 0.9708333333333333
+  },
+  "chengdu_prescreened": [
+    {
+      "budget_fraction": 0.1,
+      "mean_n": 7.5,
+      "mean_pool": 70.83333333333333,
+      "k_over_N": 0.10588235294117648,
+      "d_geom_km": 24.58954494315873,
+      "d_geom_over_L": 2.458954494315873,
+      "d_prim_nn_km": 5.359753265797998,
+      "d_base_nn_km": 3.4932790977058645,
+      "d_prim_nn_over_L": 0.5359753265797998,
+      "mse_red_vs_cov_pct": -2.830373890652571,
+      "mse_red_vs_rand_pct": 2.8319222243228914
+    },
+    {
+      "budget_fraction": 0.2,
+      "mean_n": 14.5,
+      "mean_pool": 70.83333333333333,
+      "k_over_N": 0.20470588235294118,
+      "d_geom_km": 17.684676600705178,
+      "d_geom_over_L": 1.7684676600705178,
+      "d_prim_nn_km": 3.1789806984287083,
+      "d_base_nn_km": 3.0303865144710387,
+      "d_prim_nn_over_L": 0.31789806984287083,
+      "mse_red_vs_cov_pct": 0.6228309593596992,
+      "mse_red_vs_rand_pct": 1.5816615768732167
+    },
+    {
+      "budget_fraction": 0.3,
+      "mean_n": 21.666666666666668,
+      "mean_pool": 70.83333333333333,
+      "k_over_N": 0.3058823529411765,
+      "d_geom_km": 14.467219557176902,
+      "d_geom_over_L": 1.4467219557176902,
+      "d_prim_nn_km": 2.7054019138568965,
+      "d_base_nn_km": 2.5988618121470197,
+      "d_prim_nn_over_L": 0.27054019138568963,
+      "mse_red_vs_cov_pct": 0.05851153174185608,
+      "mse_red_vs_rand_pct": 2.2220580893568376
+    },
+    {
+      "budget_fraction": 0.5,
+      "mean_n": 35.833333333333336,
+      "mean_pool": 70.83333333333333,
+      "k_over_N": 0.5058823529411766,
+      "d_geom_km": 11.249611346883105,
+      "d_geom_over_L": 1.1249611346883106,
+      "d_prim_nn_km": 2.206923340131572,
+      "d_base_nn_km": 1.9997754677090038,
+      "d_prim_nn_over_L": 0.2206923340131572,
+      "mse_red_vs_cov_pct": -2.574149333883158,
+      "mse_red_vs_rand_pct": -0.6724160973844429
+    }
+  ],
+  "deadrun": [
+    {
+      "n_sampled": 10,
+      "pool_size": 79.2,
+      "k_over_N": 0.12626262626262627,
+      "d_geom_km": 0.605,
+      "d_geom_over_L": 1.21,
+      "d_prim_nn_km": 0.42500000000000016,
+      "d_base_nn_km": 0.25,
+      "d_prim_nn_over_L": 0.8500000000000003,
+      "d_base_nn_over_L": 0.5,
+      "mse_red_vs_cov_pct": 75.774605378195,
+      "mse_red_vs_rand_pct": 49.0297412619174
+    },
+    {
+      "n_sampled": 20,
+      "pool_size": 79.2,
+      "k_over_N": 0.25252525252525254,
+      "d_geom_km": 0.3025,
+      "d_geom_over_L": 0.605,
+      "d_prim_nn_km": 0.23000000000000007,
+      "d_base_nn_km": 0.25,
+      "d_prim_nn_over_L": 0.46000000000000013,
+      "d_base_nn_over_L": 0.5,
+      "mse_red_vs_cov_pct": 0.6992928523125941,
+      "mse_red_vs_rand_pct": 34.5272534548387
+    },
+    {
+      "n_sampled": 30,
+      "pool_size": 79.2,
+      "k_over_N": 0.3787878787878788,
+      "d_geom_km": 0.20166666666666666,
+      "d_geom_over_L": 0.4033333333333333,
+      "d_prim_nn_km": 0.13999999999999987,
+      "d_base_nn_km": 0.0850000000000001,
+      "d_prim_nn_over_L": 0.27999999999999975,
+      "d_base_nn_over_L": 0.1700000000000002,
+      "mse_red_vs_cov_pct": -0.7552313855292647,
+      "mse_red_vs_rand_pct": 24.709397885618557
+    }
+  ]
+}

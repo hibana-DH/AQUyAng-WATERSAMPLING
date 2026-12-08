@@ -1,0 +1,22 @@
+{
+  "status": "pass",
+  "raw_station_days": 2944,
+  "common_stations": 81,
+  "training_station_months": 1944,
+  "test_station_months": 972,
+  "verified_full_month_policy_replicate_budgets": 3780,
+  "checked_spatial_designs": 520,
+  "verified_visit_day_quota_and_list_results": 1260,
+  "independently_reconstructed_station_month_policy_losses": 4860,
+  "main_text_checks": {
+    "one_extra_station": true,
+    "all_simple_controls": true,
+    "random_lower_interval": true,
+    "budget_direction": true,
+    "monthly_consistency": true,
+    "tie_sensitivity": true,
+    "dl_zero": true,
+    "dl_full": true
+  },
+  "main_text_criteria_met": true
+}
